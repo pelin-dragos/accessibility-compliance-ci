@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Spike fixture: a page with planted violations, one per rule, and nothing else.
+     Its purpose is to prove that the rule set in src/axe.ts catches what it claims to catch.
+     This is a throwaway page for stage 1; the real lab (one control and one violation per
+     WCAG 2.2 criterion, with a catalogue written first) is stage 2. -->
+<html>
+  <head>
+    <title>Planted violations</title>
+    <style>
+      body {
+        font-family: sans-serif;
+      }
+      .faint {
+        color: #b3b3b3;
+        background: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Planted violations</h1>
+      <p class="faint">This grey paragraph is below the contrast a reader needs.</p>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
+      <input type="text" />
+      <button></button>
+    </main>
+  </body>
+</html>

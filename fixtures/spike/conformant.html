@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Spike fixture: the conformant control for the planted page. Same layout, nothing broken.
+     It must scan with zero violations; if this page ever reports one, a rule or a version
+     changed and the catalogue in stage 2 has to be looked at. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Conformant control</title>
+    <style>
+      body {
+        font-family: sans-serif;
+      }
+      .strong {
+        color: #1a1a1a;
+        background: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Conformant control</h1>
+      <p class="strong">This paragraph has the contrast a reader needs.</p>
+      <img
+        src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+        alt="A one pixel placeholder image"
+      />
+      <label for="named-button">A labelled button</label>
+      <button id="named-button" type="button">Continue</button>
+    </main>
+  </body>
+</html>
