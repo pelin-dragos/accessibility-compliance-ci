@@ -1,0 +1,466 @@
+{
+  "entries": [
+    {
+      "id": "LV-01",
+      "criterion": "1.1.1",
+      "level": "A",
+      "kind": "section",
+      "page": "text-alternatives.html",
+      "control": "#lv-01-control",
+      "violation": "#lv-01-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "image-alt"
+      },
+      "planted": "image with no alt"
+    },
+    {
+      "id": "LV-02",
+      "criterion": "1.2.1",
+      "level": "A",
+      "kind": "section",
+      "page": "media.html",
+      "control": "#lv-02-control",
+      "violation": "#lv-02-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "audio-transcript"
+      },
+      "planted": "audio with no captions track"
+    },
+    {
+      "id": "LV-03",
+      "criterion": "1.2.2",
+      "level": "A",
+      "kind": "section",
+      "page": "media.html",
+      "control": "#lv-03-control",
+      "violation": "#lv-03-violation",
+      "planned": {
+        "by": "axe-review",
+        "rule": "video-caption"
+      },
+      "planted": "video with no captions track"
+    },
+    {
+      "id": "LV-04",
+      "criterion": "1.2.5",
+      "level": "AA",
+      "kind": "section",
+      "page": "media.html",
+      "control": "#lv-04-control",
+      "violation": "#lv-04-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "audio-description"
+      },
+      "planted": "video with no descriptions track"
+    },
+    {
+      "id": "LV-05",
+      "criterion": "1.3.1",
+      "level": "A",
+      "kind": "section",
+      "page": "structure.html",
+      "control": "#lv-05-control",
+      "violation": "#lv-05-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "list"
+      },
+      "planted": "div children inside a ul"
+    },
+    {
+      "id": "LV-06",
+      "criterion": "1.3.2",
+      "level": "A",
+      "kind": "section",
+      "page": "structure.html",
+      "control": "#lv-06-control",
+      "violation": "#lv-06-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "reading-order"
+      },
+      "planted": "CSS order reverses the visual order against the DOM"
+    },
+    {
+      "id": "LV-07",
+      "criterion": "1.3.3",
+      "level": "A",
+      "kind": "section",
+      "page": "structure.html",
+      "control": "#lv-07-control",
+      "violation": "#lv-07-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "sensory-instructions"
+      },
+      "planted": "instruction names only shape and position"
+    },
+    {
+      "id": "LV-08",
+      "criterion": "1.3.5",
+      "level": "AA",
+      "kind": "section",
+      "page": "structure.html",
+      "control": "#lv-08-control",
+      "violation": "#lv-08-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "input-purpose"
+      },
+      "planted": "e-mail field with no autocomplete"
+    },
+    {
+      "id": "LV-09",
+      "criterion": "2.4.6",
+      "level": "AA",
+      "kind": "section",
+      "page": "structure.html",
+      "control": "#lv-09-control",
+      "violation": "#lv-09-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "heading-text"
+      },
+      "planted": "empty h2"
+    },
+    {
+      "id": "LV-10",
+      "criterion": "1.4.1",
+      "level": "A",
+      "kind": "section",
+      "page": "color.html",
+      "control": "#lv-10-control",
+      "violation": "#lv-10-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "link-in-text-block"
+      },
+      "planted": "link in text distinguished by colour only"
+    },
+    {
+      "id": "LV-11",
+      "criterion": "1.4.3",
+      "level": "AA",
+      "kind": "section",
+      "page": "color.html",
+      "control": "#lv-11-control",
+      "violation": "#lv-11-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "color-contrast"
+      },
+      "planted": "faint grey text on white"
+    },
+    {
+      "id": "LV-12",
+      "criterion": "1.4.11",
+      "level": "AA",
+      "kind": "section",
+      "page": "color.html",
+      "control": "#lv-12-control",
+      "violation": "#lv-12-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "non-text-contrast"
+      },
+      "planted": "input border barely above white"
+    },
+    {
+      "id": "LV-13",
+      "criterion": "2.1.1",
+      "level": "A",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-13-control",
+      "violation": "#lv-13-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "keyboard-reachable"
+      },
+      "planted": "div with onclick, not focusable"
+    },
+    {
+      "id": "LV-14",
+      "criterion": "2.1.2",
+      "level": "A",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-14-control",
+      "violation": "#lv-14-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "no-keyboard-trap"
+      },
+      "planted": "input that swallows Tab"
+    },
+    {
+      "id": "LV-15",
+      "criterion": "2.1.4",
+      "level": "A",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-15-control",
+      "violation": "#lv-15-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "single-key-shortcuts"
+      },
+      "planted": "single-key shortcut on k"
+    },
+    {
+      "id": "LV-16",
+      "criterion": "2.2.2",
+      "level": "A",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-16-control",
+      "violation": "#lv-16-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "moving-content"
+      },
+      "planted": "looping animation with no pause control"
+    },
+    {
+      "id": "LV-17",
+      "criterion": "2.4.3",
+      "level": "A",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-17-control",
+      "violation": "#lv-17-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "focus-order"
+      },
+      "planted": "positive tabindex reverses the focus order"
+    },
+    {
+      "id": "LV-18",
+      "criterion": "2.4.7",
+      "level": "AA",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-18-control",
+      "violation": "#lv-18-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "focus-visible"
+      },
+      "planted": "outline removed on focus"
+    },
+    {
+      "id": "LV-19",
+      "criterion": "2.4.11",
+      "level": "AA",
+      "kind": "section",
+      "page": "keyboard.html",
+      "control": "#lv-19-control",
+      "violation": "#lv-19-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "focus-not-obscured"
+      },
+      "planted": "sticky bar over the focused control",
+      "incidental": {
+        "color-contrast": "axe cannot compute contrast under the sticky bar: \"Element's background color could not be determined because it is overlapped by another element\". It is a side effect of the planted overlap, not a catch of 2.4.11."
+      }
+    },
+    {
+      "id": "LV-20",
+      "criterion": "2.4.4",
+      "level": "A",
+      "kind": "section",
+      "page": "navigation.html",
+      "control": "#lv-20-control",
+      "violation": "#lv-20-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "link-name"
+      },
+      "planted": "link with no text"
+    },
+    {
+      "id": "LV-21",
+      "criterion": "2.5.3",
+      "level": "A",
+      "kind": "section",
+      "page": "navigation.html",
+      "control": "#lv-21-control",
+      "violation": "#lv-21-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "label-content-name-mismatch"
+      },
+      "planted": "visible Submit, aria-label Send order now"
+    },
+    {
+      "id": "LV-22",
+      "criterion": "2.5.8",
+      "level": "AA",
+      "kind": "section",
+      "page": "navigation.html",
+      "control": "#lv-22-control",
+      "violation": "#lv-22-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "target-size"
+      },
+      "planted": "two 12px buttons side by side"
+    },
+    {
+      "id": "LV-23",
+      "criterion": "3.3.2",
+      "level": "A",
+      "kind": "section",
+      "page": "inputs.html",
+      "control": "#lv-23-control",
+      "violation": "#lv-23-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "label"
+      },
+      "planted": "input with no label"
+    },
+    {
+      "id": "LV-24",
+      "criterion": "3.3.1",
+      "level": "A",
+      "kind": "section",
+      "page": "inputs.html",
+      "control": "#lv-24-control",
+      "violation": "#lv-24-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "error-identification"
+      },
+      "planted": "error shown by a red border only"
+    },
+    {
+      "id": "LV-25",
+      "criterion": "3.3.3",
+      "level": "AA",
+      "kind": "section",
+      "page": "inputs.html",
+      "control": "#lv-25-control",
+      "violation": "#lv-25-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "error-suggestion"
+      },
+      "planted": "error says only Invalid"
+    },
+    {
+      "id": "LV-26",
+      "criterion": "3.3.4",
+      "level": "AA",
+      "kind": "section",
+      "page": "inputs.html",
+      "control": "#lv-26-control",
+      "violation": "#lv-26-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "error-prevention"
+      },
+      "planted": "delete happens with no confirmation"
+    },
+    {
+      "id": "LV-27",
+      "criterion": "3.3.7",
+      "level": "AA",
+      "kind": "section",
+      "page": "inputs.html",
+      "control": "#lv-27-control",
+      "violation": "#lv-27-violation",
+      "planned": {
+        "by": "manual",
+        "rule": "redundant-entry"
+      },
+      "planted": "address asked again on the second step"
+    },
+    {
+      "id": "LV-28",
+      "criterion": "3.3.8",
+      "level": "AA",
+      "kind": "section",
+      "page": "inputs.html",
+      "control": "#lv-28-control",
+      "violation": "#lv-28-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "paste-allowed"
+      },
+      "planted": "password field that blocks paste"
+    },
+    {
+      "id": "LV-29",
+      "criterion": "4.1.2",
+      "level": "A",
+      "kind": "section",
+      "page": "status.html",
+      "control": "#lv-29-control",
+      "violation": "#lv-29-violation",
+      "planned": {
+        "by": "axe",
+        "rule": "button-name"
+      },
+      "planted": "button with no accessible name"
+    },
+    {
+      "id": "LV-30",
+      "criterion": "4.1.3",
+      "level": "AA",
+      "kind": "section",
+      "page": "status.html",
+      "control": "#lv-30-control",
+      "violation": "#lv-30-violation",
+      "planned": {
+        "by": "scripted",
+        "rule": "status-announced"
+      },
+      "planted": "message inserted with no live region"
+    },
+    {
+      "id": "LV-31",
+      "criterion": "2.4.1",
+      "level": "A",
+      "kind": "page",
+      "controlPage": "pages/bypass-control.html",
+      "violationPage": "pages/bypass-violation.html",
+      "planned": {
+        "by": "axe-review",
+        "rule": "bypass"
+      },
+      "planted": "no skip link, repeated navigation, no landmarks"
+    },
+    {
+      "id": "LV-32",
+      "criterion": "2.4.2",
+      "level": "A",
+      "kind": "page",
+      "controlPage": "pages/titled.html",
+      "violationPage": "pages/untitled.html",
+      "planned": {
+        "by": "axe",
+        "rule": "document-title"
+      },
+      "planted": "page with no title"
+    },
+    {
+      "id": "LV-33",
+      "criterion": "3.1.1",
+      "level": "A",
+      "kind": "page",
+      "controlPage": "pages/lang.html",
+      "violationPage": "pages/no-lang.html",
+      "planned": {
+        "by": "axe",
+        "rule": "html-has-lang"
+      },
+      "planted": "page with no lang attribute"
+    }
+  ]
+}

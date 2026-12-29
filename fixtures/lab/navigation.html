@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: navigation and targets</title>
+    <style>
+      .target-ok {
+        width: 24px;
+        height: 24px;
+        padding: 0;
+      }
+      .target-small {
+        width: 12px;
+        height: 12px;
+        padding: 0;
+        font-size: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-20" data-role="control" id="lv-20-control">
+        <h2>LV-20 Link Purpose in Context (2.4.4) — control</h2>
+        <a href="#delivery">Read the delivery terms</a>
+      </section>
+      <section data-lab="LV-20" data-role="violation" id="lv-20-violation">
+        <h2>LV-20 Link Purpose in Context (2.4.4) — violation</h2>
+        <a href="#delivery"></a>
+      </section>
+      <section data-lab="LV-21" data-role="control" id="lv-21-control">
+        <h2>LV-21 Label in Name (2.5.3) — control</h2>
+        <button type="button" aria-label="Submit order">Submit order</button>
+      </section>
+      <section data-lab="LV-21" data-role="violation" id="lv-21-violation">
+        <h2>LV-21 Label in Name (2.5.3) — violation</h2>
+        <button type="button" aria-label="Send order now">Submit</button>
+      </section>
+      <section data-lab="LV-22" data-role="control" id="lv-22-control">
+        <h2>LV-22 Target Size Minimum (2.5.8) — control</h2>
+        <button type="button" class="target-ok">A</button>
+        <button type="button" class="target-ok">B</button>
+      </section>
+      <section data-lab="LV-22" data-role="violation" id="lv-22-violation">
+        <h2>LV-22 Target Size Minimum (2.5.8) — violation</h2>
+        <button type="button" class="target-small">A</button
+        ><button type="button" class="target-small">B</button>
+      </section>
+    </main>
+  </body>
+</html>

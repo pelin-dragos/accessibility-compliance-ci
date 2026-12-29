@@ -1,0 +1,140 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: keyboard</title>
+    <style>
+      .fake-button {
+        display: inline-block;
+        padding: 6px 12px;
+        background: #0b5ed7;
+        color: #ffffff;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .moving {
+        display: inline-block;
+        animation: slide 3s linear infinite alternate;
+      }
+      @keyframes slide {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(40px);
+        }
+      }
+      .ring:focus-visible {
+        outline: 2px solid #0b5ed7;
+      }
+      .no-ring:focus-visible,
+      .no-ring:focus {
+        outline: none;
+      }
+      .clear-box {
+        position: relative;
+        padding: 4px;
+      }
+      .obscured-box {
+        position: relative;
+        padding: 4px;
+      }
+      .obscured-box .cover {
+        position: absolute;
+        inset: 0 0 auto 0;
+        display: block;
+        height: 28px;
+        background: #333333;
+        color: #ffffff;
+        z-index: 2;
+      }
+      .obscured-box button {
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-13" data-role="control" id="lv-13-control">
+        <h2>LV-13 Keyboard (2.1.1) — control</h2>
+        <button type="button">Place order</button>
+      </section>
+      <section data-lab="LV-13" data-role="violation" id="lv-13-violation">
+        <h2>LV-13 Keyboard (2.1.1) — violation</h2>
+        <div
+          class="fake-button"
+          onclick="document.getElementById('lv-13-out').textContent = 'clicked'"
+        >
+          Place order
+        </div>
+        <p id="lv-13-out"></p>
+      </section>
+      <section data-lab="LV-14" data-role="control" id="lv-14-control">
+        <h2>LV-14 No Keyboard Trap (2.1.2) — control</h2>
+        <button type="button">First</button> <button type="button">Second</button>
+      </section>
+      <section data-lab="LV-14" data-role="violation" id="lv-14-violation">
+        <h2>LV-14 No Keyboard Trap (2.1.2) — violation</h2>
+        <label for="lv-14-trap">Field that swallows Tab</label>
+        <input id="lv-14-trap" onkeydown="if (event.key === 'Tab') event.preventDefault();" />
+      </section>
+      <section data-lab="LV-15" data-role="control" id="lv-15-control">
+        <h2>LV-15 Character Key Shortcuts (2.1.4) — control</h2>
+        <p>Press Ctrl+Alt+K to open the basket.</p>
+      </section>
+      <section data-lab="LV-15" data-role="violation" id="lv-15-violation">
+        <h2>LV-15 Character Key Shortcuts (2.1.4) — violation</h2>
+        <p>Press K to open the basket.</p>
+      </section>
+      <section data-lab="LV-16" data-role="control" id="lv-16-control">
+        <h2>LV-16 Pause, Stop, Hide (2.2.2) — control</h2>
+        <p>Static announcement: free delivery this week.</p>
+      </section>
+      <section data-lab="LV-16" data-role="violation" id="lv-16-violation">
+        <h2>LV-16 Pause, Stop, Hide (2.2.2) — violation</h2>
+        <p class="moving">Moving announcement: free delivery this week, and it never stops.</p>
+      </section>
+      <section data-lab="LV-17" data-role="control" id="lv-17-control">
+        <h2>LV-17 Focus Order (2.4.3) — control</h2>
+        <button type="button">Step one</button> <button type="button">Step two</button>
+      </section>
+      <section data-lab="LV-17" data-role="violation" id="lv-17-violation">
+        <h2>LV-17 Focus Order (2.4.3) — violation</h2>
+        <button type="button" tabindex="2">Step one</button>
+        <button type="button" tabindex="1">Step two</button>
+      </section>
+      <section data-lab="LV-18" data-role="control" id="lv-18-control">
+        <h2>LV-18 Focus Visible (2.4.7) — control</h2>
+        <button type="button" class="ring">Continue</button>
+      </section>
+      <section data-lab="LV-18" data-role="violation" id="lv-18-violation">
+        <h2>LV-18 Focus Visible (2.4.7) — violation</h2>
+        <button type="button" class="no-ring">Continue</button>
+      </section>
+      <section data-lab="LV-19" data-role="control" id="lv-19-control">
+        <h2>LV-19 Focus Not Obscured (2.4.11) — control</h2>
+        <div class="clear-box"><button type="button">Save address</button></div>
+      </section>
+      <section data-lab="LV-19" data-role="violation" id="lv-19-violation">
+        <h2>LV-19 Focus Not Obscured (2.4.11) — violation</h2>
+        <div class="obscured-box">
+          <span class="cover" aria-hidden="true"></span><button type="button">Save address</button>
+        </div>
+      </section>
+    </main>
+    <script>
+      document.addEventListener("keydown", function (event) {
+        if (event.ctrlKey && event.altKey && event.key.toLowerCase() === "k") {
+          document.body.dataset.cart = "open";
+        }
+        if (!event.ctrlKey && !event.altKey && event.key.toLowerCase() === "k") {
+          document.body.dataset.cart = "open";
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: inputs and errors</title>
+    <style>
+      .red-border {
+        border: 2px solid #cc0000;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-23" data-role="control" id="lv-23-control">
+        <h2>LV-23 Labels or Instructions (3.3.2) — control</h2>
+        <label for="lv-23-name">Full name</label> <input id="lv-23-name" type="text" />
+      </section>
+      <section data-lab="LV-23" data-role="violation" id="lv-23-violation">
+        <h2>LV-23 Labels or Instructions (3.3.2) — violation</h2>
+        <input type="text" name="name" />
+      </section>
+      <section data-lab="LV-24" data-role="control" id="lv-24-control">
+        <h2>LV-24 Error Identification (3.3.1) — control</h2>
+        <label for="lv-24-email">E-mail</label>
+        <input id="lv-24-email" aria-invalid="true" aria-describedby="lv-24-error" type="email" />
+        <p id="lv-24-error" role="alert">Enter an e-mail address such as name@example.com.</p>
+      </section>
+      <section data-lab="LV-24" data-role="violation" id="lv-24-violation">
+        <h2>LV-24 Error Identification (3.3.1) — violation</h2>
+        <label for="lv-24-bad">E-mail</label>
+        <input id="lv-24-bad" class="red-border" type="email" />
+      </section>
+      <section data-lab="LV-25" data-role="control" id="lv-25-control">
+        <h2>LV-25 Error Suggestion (3.3.3) — control</h2>
+        <label for="lv-25-postcode">Postcode</label>
+        <input id="lv-25-postcode" aria-describedby="lv-25-error" type="text" />
+        <p id="lv-25-error">Use four digits and two letters, for example 1234 AB.</p>
+      </section>
+      <section data-lab="LV-25" data-role="violation" id="lv-25-violation">
+        <h2>LV-25 Error Suggestion (3.3.3) — violation</h2>
+        <label for="lv-25-bad">Postcode</label>
+        <input id="lv-25-bad" aria-describedby="lv-25-bad-error" type="text" />
+        <p id="lv-25-bad-error">Invalid.</p>
+      </section>
+      <section data-lab="LV-26" data-role="control" id="lv-26-control">
+        <h2>LV-26 Error Prevention (3.3.4) — control</h2>
+        <label><input type="checkbox" /> I confirm I want to delete order 1042</label>
+        <button type="button">Delete order</button>
+      </section>
+      <section data-lab="LV-26" data-role="violation" id="lv-26-violation">
+        <h2>LV-26 Error Prevention (3.3.4) — violation</h2>
+        <button type="button">Delete order</button>
+      </section>
+      <section data-lab="LV-27" data-role="control" id="lv-27-control">
+        <h2>LV-27 Redundant Entry (3.3.7) — control</h2>
+        <label for="lv-27-billing">Billing address</label>
+        <input id="lv-27-billing" type="text" value="1 Test Street" /><label
+          ><input type="checkbox" checked /> Delivery address is the same</label
+        >
+      </section>
+      <section data-lab="LV-27" data-role="violation" id="lv-27-violation">
+        <h2>LV-27 Redundant Entry (3.3.7) — violation</h2>
+        <label for="lv-27-first">Billing address</label>
+        <input id="lv-27-first" type="text" value="1 Test Street" /><label for="lv-27-second"
+          >Delivery address</label
+        >
+        <input id="lv-27-second" type="text" value="" />
+      </section>
+      <section data-lab="LV-28" data-role="control" id="lv-28-control">
+        <h2>LV-28 Accessible Authentication (3.3.8) — control</h2>
+        <label for="lv-28-pw">Password</label>
+        <input id="lv-28-pw" type="password" autocomplete="current-password" />
+      </section>
+      <section data-lab="LV-28" data-role="violation" id="lv-28-violation">
+        <h2>LV-28 Accessible Authentication (3.3.8) — violation</h2>
+        <label for="lv-28-bad">Password</label>
+        <input
+          id="lv-28-bad"
+          type="password"
+          autocomplete="off"
+          onpaste="return false;"
+          oncopy="return false;"
+        />
+      </section>
+    </main>
+  </body>
+</html>

@@ -7,7 +7,7 @@ if (existsSync(".env")) process.loadEnvFile(".env");
 const isCi = Boolean(process.env["CI"]);
 
 export default defineConfig({
-  testDir: "./tests/spike",
+  testDir: "./tests",
 
   fullyParallel: true,
 

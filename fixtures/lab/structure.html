@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: structure</title>
+    <style>
+      .seq-reversed {
+        display: flex;
+        flex-direction: row-reverse;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-05" data-role="control" id="lv-05-control">
+        <h2>LV-05 Info and Relationships (1.3.1) — control</h2>
+        <ul>
+          <li>First item</li>
+          <li>Second item</li>
+        </ul>
+      </section>
+      <section data-lab="LV-05" data-role="violation" id="lv-05-violation">
+        <h2>LV-05 Info and Relationships (1.3.1) — violation</h2>
+        <ul>
+          <div>First item</div>
+          <div>Second item</div>
+        </ul>
+      </section>
+      <section data-lab="LV-06" data-role="control" id="lv-06-control">
+        <h2>LV-06 Meaningful Sequence (1.3.2) — control</h2>
+        <div class="seq">
+          <p>Step 1: fill in the form.</p>
+          <p>Step 2: press Send.</p>
+        </div>
+      </section>
+      <section data-lab="LV-06" data-role="violation" id="lv-06-violation">
+        <h2>LV-06 Meaningful Sequence (1.3.2) — violation</h2>
+        <div class="seq-reversed">
+          <p>Step 1: fill in the form.</p>
+          <p>Step 2: press Send.</p>
+        </div>
+      </section>
+      <section data-lab="LV-07" data-role="control" id="lv-07-control">
+        <h2>LV-07 Sensory Characteristics (1.3.3) — control</h2>
+        <p>Press the Continue button to save your address.</p>
+      </section>
+      <section data-lab="LV-07" data-role="violation" id="lv-07-violation">
+        <h2>LV-07 Sensory Characteristics (1.3.3) — violation</h2>
+        <p>Press the round button on the right to save your address.</p>
+      </section>
+      <section data-lab="LV-08" data-role="control" id="lv-08-control">
+        <h2>LV-08 Identify Input Purpose (1.3.5) — control</h2>
+        <label for="lv-08-c-email">E-mail</label>
+        <input id="lv-08-c-email" type="email" autocomplete="email" />
+      </section>
+      <section data-lab="LV-08" data-role="violation" id="lv-08-violation">
+        <h2>LV-08 Identify Input Purpose (1.3.5) — violation</h2>
+        <label for="lv-08-v-email">E-mail</label> <input id="lv-08-v-email" type="email" />
+      </section>
+      <section data-lab="LV-09" data-role="control" id="lv-09-control">
+        <h2>LV-09 Headings and Labels (2.4.6) — control</h2>
+        <h3>Delivery options</h3>
+        <p>Standard and express.</p>
+      </section>
+      <section data-lab="LV-09" data-role="violation" id="lv-09-violation">
+        <h2>LV-09 Headings and Labels (2.4.6) — violation</h2>
+        <h3></h3>
+        <p>Standard and express.</p>
+      </section>
+    </main>
+  </body>
+</html>

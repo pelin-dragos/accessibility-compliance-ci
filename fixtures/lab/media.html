@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: media</title>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-02" data-role="control" id="lv-02-control">
+        <h2>LV-02 Audio-only and Video-only (1.2.1) — control</h2>
+        <audio controls preload="none" src="silence.wav">
+          <track kind="captions" src="silence-en.vtt" srclang="en" label="English captions" />
+        </audio>
+      </section>
+      <section data-lab="LV-02" data-role="violation" id="lv-02-violation">
+        <h2>LV-02 Audio-only and Video-only (1.2.1) — violation</h2>
+        <audio controls preload="none" src="silence.wav"></audio>
+      </section>
+      <section data-lab="LV-03" data-role="control" id="lv-03-control">
+        <h2>LV-03 Captions, prerecorded (1.2.2) — control</h2>
+        <video controls preload="none" width="160" height="90" src="clip.mp4">
+          <track kind="captions" src="clip-en.vtt" srclang="en" label="English captions" default />
+        </video>
+      </section>
+      <section data-lab="LV-03" data-role="violation" id="lv-03-violation">
+        <h2>LV-03 Captions, prerecorded (1.2.2) — violation</h2>
+        <video controls preload="none" width="160" height="90" src="clip.mp4"></video>
+      </section>
+      <section data-lab="LV-04" data-role="control" id="lv-04-control">
+        <h2>LV-04 Audio Description, prerecorded (1.2.5) — control</h2>
+        <video controls preload="none" width="160" height="90" src="clip.mp4">
+          <track kind="descriptions" src="clip-desc.vtt" srclang="en" label="Audio description" />
+          <track kind="captions" src="clip-en.vtt" srclang="en" label="English captions" default />
+        </video>
+      </section>
+      <section data-lab="LV-04" data-role="violation" id="lv-04-violation">
+        <h2>LV-04 Audio Description, prerecorded (1.2.5) — violation</h2>
+        <video controls preload="none" width="160" height="90" src="clip.mp4">
+          <track kind="captions" src="clip-en.vtt" srclang="en" label="English captions" default />
+        </video>
+      </section>
+    </main>
+  </body>
+</html>

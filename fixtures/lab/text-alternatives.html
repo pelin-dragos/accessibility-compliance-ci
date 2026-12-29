@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: text alternatives</title>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-01" data-role="control" id="lv-01-control">
+        <h2>LV-01 Non-text Content (1.1.1) — control</h2>
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          alt="A one pixel placeholder"
+          width="24"
+          height="24"
+        />
+      </section>
+      <section data-lab="LV-01" data-role="violation" id="lv-01-violation">
+        <h2>LV-01 Non-text Content (1.1.1) — violation</h2>
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          width="24"
+          height="24"
+        />
+      </section>
+    </main>
+  </body>
+</html>

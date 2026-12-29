@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- Planted-violation lab (stage 2). See docs/planted-violations.md for the catalogue.
+     Each section is one criterion: a conformant control and a planted violation.
+     The harness scans the sections one at a time with axe's include. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab: colour and contrast</title>
+    <style>
+      a {
+        color: #33518c;
+      }
+      p {
+        color: #000000;
+      }
+      .underlined {
+        text-decoration: underline;
+      }
+      .colour-only {
+        text-decoration: none;
+      }
+      .strong-text {
+        color: #1a1a1a;
+        background: #ffffff;
+      }
+      .faint-text {
+        color: #b3b3b3;
+        background: #ffffff;
+      }
+      .border-ok {
+        border: 2px solid #767676;
+        padding: 4px;
+      }
+      .border-faint {
+        border: 2px solid #e9e9e9;
+        padding: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section data-lab="LV-10" data-role="control" id="lv-10-control">
+        <h2>LV-10 Use of Color (1.4.1) — control</h2>
+        <p>Read the <a class="underlined" href="#terms">delivery terms</a> before paying.</p>
+      </section>
+      <section data-lab="LV-10" data-role="violation" id="lv-10-violation">
+        <h2>LV-10 Use of Color (1.4.1) — violation</h2>
+        <p>Read the <a class="colour-only" href="#terms">delivery terms</a> before paying.</p>
+      </section>
+      <section data-lab="LV-11" data-role="control" id="lv-11-control">
+        <h2>LV-11 Contrast Minimum (1.4.3) — control</h2>
+        <p class="strong-text">This paragraph is dark on white.</p>
+      </section>
+      <section data-lab="LV-11" data-role="violation" id="lv-11-violation">
+        <h2>LV-11 Contrast Minimum (1.4.3) — violation</h2>
+        <p class="faint-text">This paragraph is faint on white.</p>
+      </section>
+      <section data-lab="LV-12" data-role="control" id="lv-12-control">
+        <h2>LV-12 Non-text Contrast (1.4.11) — control</h2>
+        <label for="lv-12-c">Postcode</label> <input id="lv-12-c" class="border-ok" type="text" />
+      </section>
+      <section data-lab="LV-12" data-role="violation" id="lv-12-violation">
+        <h2>LV-12 Non-text Contrast (1.4.11) — violation</h2>
+        <label for="lv-12-v">Postcode</label>
+        <input id="lv-12-v" class="border-faint" type="text" />
+      </section>
+    </main>
+  </body>
+</html>
