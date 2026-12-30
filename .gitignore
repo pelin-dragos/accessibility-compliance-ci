@@ -10,3 +10,5 @@ blob-report/
 .env
 coverage/
 .metrics/
+# Generated scan reports (rebuilt on every run; numbers land in docs/)
+reports/

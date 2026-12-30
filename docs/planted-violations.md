@@ -123,7 +123,11 @@ passes and the surprises:
   element"). LV-19 records it as `incidental` in `lab.json`; it is a side effect of the planted
   overlap, not a catch of 2.4.11, which stays a scripted check.
 
-The lab now runs as 33 tests: every conformant control raises no violation and needs no
+Stage 3 added `tests/lab/scripted.spec.ts`: the 11 checks named `scripted` in the catalogue are
+implemented in `src/checks/scripted.ts` and proved in the lab — each passes the conformant
+control and fails the planted violation (11 of 11, `SCRIPTED-RESULT`). No entry changed class.
+
+The lab now runs as 44 tests (33 axe + 11 scripted): every conformant control raises no violation and needs no
 review; every axe entry fires its named rule as a violation; the two review entries land in
 `incomplete`; the 20 blind-spot entries are silent. Together with the 22 criteria that are
 outside the lab, the split of the 55 WCAG 2.2 A/AA criteria is: 11 caught by an axe rule in

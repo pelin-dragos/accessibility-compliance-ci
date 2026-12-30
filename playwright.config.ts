@@ -9,7 +9,9 @@ const isCi = Boolean(process.env["CI"]);
 export default defineConfig({
   testDir: "./tests",
 
-  fullyParallel: true,
+  // Tests inside a file run in order in one worker: the measurement specs collect their
+  // results into one report, and two workers would each write their own half.
+  fullyParallel: false,
 
   // A leftover `test.only` must never reach the main branch.
   forbidOnly: isCi,
