@@ -139,3 +139,38 @@ test("every failure reason adds up in one result", () => {
   expect(result.staleWaivers.map((e) => e.key)).toEqual(["gone"]);
   expect(result.newFindings.map((f) => f.key)).toEqual(["brand new"]);
 });
+
+test("an entry scoped to another platform is neither required nor stale", () => {
+  const linuxOnly = waived("linux-only", "2027-06-30", { platform: "linux" });
+
+  // On Windows the entry is set aside: absent from the findings, not stale, listed as other-platform.
+  const onWindows = evaluateGate([], baseline([linuxOnly]), TODAY, "win32");
+  expect(onWindows.passed).toBe(true);
+  expect(onWindows.otherPlatformEntries.map((entry) => entry.key)).toEqual(["linux-only"]);
+  expect(onWindows.staleWaivers).toEqual([]);
+
+  // On Linux it is required: missing finding = stale waiver.
+  const missingOnLinux = evaluateGate([], baseline([linuxOnly]), TODAY, "linux");
+  expect(missingOnLinux.passed).toBe(false);
+  expect(missingOnLinux.staleWaivers.map((entry) => entry.key)).toEqual(["linux-only"]);
+
+  // And accepted when the finding is there.
+  const presentOnLinux = evaluateGate(
+    [finding("linux-only")],
+    baseline([linuxOnly]),
+    TODAY,
+    "linux",
+  );
+  expect(presentOnLinux.passed).toBe(true);
+  expect(presentOnLinux.acceptedWaivers.map((entry) => entry.key)).toEqual(["linux-only"]);
+
+  // A platform outside the three known values is an invalid entry, not a silent pass.
+  const unknown = evaluateGate(
+    [],
+    baseline([waived("scoped", "2027-06-30", { platform: "beos" })]),
+    TODAY,
+    "win32",
+  );
+  expect(unknown.passed).toBe(false);
+  expect(unknown.invalidEntries.join(" ")).toContain("platform");
+});

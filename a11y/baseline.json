@@ -432,6 +432,20 @@
       }
     },
     {
+      "key": "3d91ba77b52bffdd",
+      "kind": "scripted",
+      "rule": "reflow",
+      "criterion": "1.4.10",
+      "class": "defect",
+      "note": "At 320 CSS px the cart table overflows with the Linux fonts (measured on Ubuntu: scrollWidth 430 against viewport 320; on Windows with Segoe UI the same page fits at 320). The defect is real and font-dependent, so the entry is scoped to linux.",
+      "platform": "linux",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 cart table needs 430 px at a 320 px viewport with the Linux fonts (four columns). Reported, not patched in the SUT. Scoped to linux: with the Windows fonts the page fits 320 px and the finding is not measured there.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
       "key": "09f5bc80e04d7ef6",
       "kind": "axe",
       "rule": "target-size",

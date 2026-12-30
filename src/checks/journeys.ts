@@ -63,18 +63,23 @@ export async function reflow(page: Page, path: string): Promise<CheckOutcome> {
   const overflow = await page.evaluate(() => {
     const doc = document.documentElement;
     const wide = doc.scrollWidth > window.innerWidth + 1;
+    /* Outermost elements only: when a table overflows, its thead, tr, th, tbody, td and the
+       links inside them all do, and listing each of them would turn one defect into fifteen.
+       The label carries no measurement, so the finding's key is the same on every machine; the
+       numbers go to the detail. */
     const offenders: string[] = [];
     if (wide) {
+      const over = new Set<Element>();
       for (const el of document.querySelectorAll<HTMLElement>("body *")) {
         const rect = el.getBoundingClientRect();
-        if (rect.width === 0) continue;
-        if (rect.right > window.innerWidth + 1) {
-          const test = el.getAttribute("data-test");
-          offenders.push(
-            `${el.tagName.toLowerCase()}${test ? `[data-test=${test}]` : ""} right=${String(Math.round(rect.right))}`,
-          );
-        }
-        if (offenders.length >= 15) break;
+        if (rect.width > 0 && rect.right > window.innerWidth + 1) over.add(el);
+      }
+      for (const el of over) {
+        if (el.parentElement && over.has(el.parentElement)) continue;
+        const test = el.getAttribute("data-test");
+        const label = `${el.tagName.toLowerCase()}${test ? `[data-test=${test}]` : ""}`;
+        if (!offenders.includes(label)) offenders.push(label);
+        if (offenders.length >= 10) break;
       }
     }
     return { scrollWidth: doc.scrollWidth, width: window.innerWidth, wide, offenders };

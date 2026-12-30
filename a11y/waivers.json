@@ -5,259 +5,267 @@
     {
       "key": "c1eb7cb8b5df066c",
       "rule": "aria-hidden-focus",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect in the shared header language selector. The SUT is pinned by tag and never patched from this repo: the project measures and reports, it does not restyle the application under test. Re-check at expiry or when upstream ships a fix.",
       "expires": "2027-06-30"
     },
     {
       "key": "81638790dbb817c5",
       "rule": "button-name",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect: an icon-only button without an accessible name in the sign-in/registration forms. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "139b217ecd8fb8b5",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "2f460c2cd46f6665",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "4e87ec3f1e38664f",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "50744eeccd0043c9",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "6fb2312eac83b641",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "7fcbf4628152eb53",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "918cf00cc453a658",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "976f6234714ad5ee",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "b24a7494ecb12c99",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "cdb89989b11fa5e1",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "e751831b9b21c643",
       "rule": "error-announcement",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "16797ef944db34d8",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "16d413cfdcf90502",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "363b9a6ef50d4ae0",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "36509086bf259df1",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "66a1e8eb7c834fea",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "690a8cb5541c7366",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "6dbc09528843e189",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "9151213e0e21015d",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "926c3fa966a6b6e9",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "a014ce305799bac7",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "b298825207453942",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "b5baa8144aa2bd9f",
       "rule": "input-purpose",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "c7ae3e221888a218",
       "rule": "label-content-name-mismatch",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect in the header cart link. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "3bfa17f51bc4ca7f",
       "rule": "list",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "42d843e9b2ba8b7d",
       "rule": "list",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "abac8c4cc4b4660f",
       "rule": "list",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "b2f2d351080debc6",
       "rule": "list",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "5a65af727074a7d3",
       "rule": "non-text-contrast",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "9f1a108a8028a691",
       "rule": "non-text-contrast",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "f4f50482997385b4",
       "rule": "non-text-contrast",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
+      "key": "3d91ba77b52bffdd",
+      "rule": "reflow",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "reason": "Upstream Toolshop 2.0 cart table needs 430 px at a 320 px viewport with the Linux fonts (four columns). Reported, not patched in the SUT. Scoped to linux: with the Windows fonts the page fits 320 px and the finding is not measured there.",
+      "expires": "2027-06-30",
+      "platform": "linux"
+    },
+    {
       "key": "09f5bc80e04d7ef6",
       "rule": "target-size",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "564919ec07b5d58b",
       "rule": "target-size",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "adfbbdef1843203a",
       "rule": "target-size",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     },
     {
       "key": "dc7cdd2ccd14a5b4",
       "rule": "target-size",
-      "owner": "Dragos (portfolio owner) \u2014 upstream: testsmith-io/practice-software-testing, tag 2.0",
+      "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
       "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
       "expires": "2027-06-30"
     }

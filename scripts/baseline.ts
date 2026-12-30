@@ -15,6 +15,7 @@ interface TriageEntry {
   readonly criterion: string;
   readonly class: "defect" | "false-positive";
   readonly note: string;
+  readonly platform?: string;
 }
 
 interface Triage {
@@ -31,6 +32,7 @@ interface WaiverFile {
     readonly owner: string;
     readonly reason: string;
     readonly expires: string;
+    readonly platform?: string;
   }[];
 }
 
@@ -62,6 +64,11 @@ for (const waiver of waiverFile.waivers) {
   }
   if (waiver.owner.trim() === "") errors.push(`waivers: ${waiver.key} has no owner`);
   if (waiver.reason.trim() === "") errors.push(`waivers: ${waiver.key} has no reason`);
+  if (waiver.platform !== entry?.platform) {
+    errors.push(
+      `waivers: ${waiver.key} platform "${waiver.platform ?? ""}" must match triage "${entry?.platform ?? ""}"`,
+    );
+  }
 }
 
 if (errors.length > 0) {
@@ -81,6 +88,7 @@ const entries: BaselineEntry[] = [...triage.entries]
       criterion: entry.criterion,
       class: entry.class,
       note: entry.note,
+      ...(entry.platform !== undefined ? { platform: entry.platform } : {}),
       ...(waiver
         ? { waiver: { owner: waiver.owner, reason: waiver.reason, expires: waiver.expires } }
         : {}),

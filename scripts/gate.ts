@@ -18,6 +18,8 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) {
   console.error(`--today must be YYYY-MM-DD, got "${today}"`);
   process.exit(2);
 }
+const platformArg = process.argv.find((arg) => arg.startsWith("--platform="));
+const platform = platformArg ? platformArg.slice("--platform=".length) : process.platform;
 
 for (const file of ["a11y/baseline.json", "reports/shop-scan.json", "reports/shop-scripted.json"]) {
   if (!existsSync(file)) {
@@ -33,19 +35,24 @@ const scan = JSON.parse(readFileSync("reports/shop-scan.json", "utf8")) as {
 const scripted = JSON.parse(readFileSync("reports/shop-scripted.json", "utf8")) as ScriptedRecord[];
 
 const current = [...axeFindings(scan.findings), ...scriptedFindings(scripted)];
-const result: GateResult = evaluateGate(current, baseline, today);
+const result: GateResult = evaluateGate(current, baseline, today, platform);
 
 function printFinding(line: string): void {
   console.log(`  - ${line}`);
 }
 
-console.log(`Gate as of ${result.asOf}: ${result.passed ? "PASS" : "FAIL"}`);
+console.log(`Gate as of ${result.asOf} (${result.platform}): ${result.passed ? "PASS" : "FAIL"}`);
 console.log(
   `  current: ${String(current.length)} findings (${String(scan.findings.length)} axe + ${String(current.length - scan.findings.length)} scripted)`,
 );
 console.log(
   `  accepted by waiver: ${String(result.acceptedWaivers.length)}, false positives: ${String(result.falsePositives.length)}, new: ${String(result.newFindings.length)}`,
 );
+if (result.otherPlatformEntries.length > 0) {
+  console.log(
+    `  scoped to another environment, not judged here: ${String(result.otherPlatformEntries.length)} (${[...new Set(result.otherPlatformEntries.map((entry) => entry.platform ?? ""))].join(", ")})`,
+  );
+}
 const expiries = result.acceptedWaivers
   .map((entry) => entry.waiver?.expires ?? "")
   .filter((value) => value !== "")

@@ -63,6 +63,11 @@ export const SEVERITY: Readonly<Record<string, SeverityAssessment>> = {
     rationale:
       "Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.",
   },
+  reflow: {
+    severity: "moderate",
+    rationale:
+      "At 320 CSS px the cart table needs sideways scrolling (measured: scrollWidth 430 against 320 on Linux fonts, 320 on Windows fonts): the purchase stays possible, the content has to be panned.",
+  },
 };
 
 export function assessSeverity(rule: string): SeverityAssessment {

@@ -10,7 +10,9 @@
      - a finding accepted by a waiver that is still valid passes;
      - a finding classified as a false positive passes (the tool is wrong, written down);
      - a defect in the baseline with no waiver fails: nothing is accepted silently;
-     - a waiver whose finding no longer appears fails: the list must stay true. */
+     - a waiver whose finding no longer appears fails: the list must stay true;
+     - an entry scoped to another environment (platform) is ignored here: a layout that depends
+       on the installed fonts is measured differently on Linux and Windows. */
 
 export type FindingKind = "axe" | "scripted";
 
@@ -37,6 +39,10 @@ export interface BaselineEntry {
   readonly class: "defect" | "false-positive";
   readonly note: string;
   readonly waiver?: Waiver;
+  /** When set, the entry exists only in that environment (e.g. "linux"): a layout that depends
+      on the installed fonts overflows at 320 px with the Linux fonts and not with the Windows
+      ones, so the waiver for it is scoped to the machines where the finding is measured. */
+  readonly platform?: string;
 }
 
 export interface Baseline {
@@ -60,10 +66,14 @@ export interface GateResult {
   readonly invalidEntries: readonly string[];
   readonly acceptedWaivers: readonly BaselineEntry[];
   readonly falsePositives: readonly BaselineEntry[];
+  /** Baseline entries scoped to another environment: neither required nor stale here. */
+  readonly otherPlatformEntries: readonly BaselineEntry[];
   readonly asOf: string;
+  readonly platform: string;
 }
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const PLATFORMS = new Set(["linux", "win32", "darwin"]);
 
 function daysBetween(from: string, to: string): number {
   const a = Date.parse(`${from}T00:00:00Z`);
@@ -74,6 +84,9 @@ function daysBetween(from: string, to: string): number {
 function validate(entry: BaselineEntry, seen: Set<string>): string[] {
   const errors: string[] = [];
   if (seen.has(entry.key)) errors.push(`duplicate key in baseline: ${entry.key}`);
+  if (entry.platform !== undefined && !PLATFORMS.has(entry.platform)) {
+    errors.push(`${entry.key}: platform "${entry.platform}" is not one of linux, win32, darwin`);
+  }
   if (entry.waiver) {
     if (entry.waiver.owner.trim() === "") errors.push(`${entry.key}: waiver has no owner`);
     if (entry.waiver.reason.trim() === "") errors.push(`${entry.key}: waiver has no reason`);
@@ -88,13 +101,19 @@ export function evaluateGate(
   current: readonly CurrentFinding[],
   baseline: Baseline,
   today: string,
+  platform: string = process.platform,
 ): GateResult {
   const byKey = new Map<string, BaselineEntry>();
   const invalidEntries: string[] = [];
   const seen = new Set<string>();
+  const otherPlatformEntries: BaselineEntry[] = [];
   for (const entry of baseline.entries) {
     invalidEntries.push(...validate(entry, seen));
     seen.add(entry.key);
+    if (entry.platform !== undefined && entry.platform !== platform) {
+      otherPlatformEntries.push(entry);
+      continue;
+    }
     byKey.set(entry.key, entry);
   }
 
@@ -132,7 +151,7 @@ export function evaluateGate(
 
   const staleWaivers: BaselineEntry[] = [];
   const unwaivedDefects: BaselineEntry[] = [];
-  for (const entry of baseline.entries) {
+  for (const entry of byKey.values()) {
     if (entry.class === "false-positive") continue;
     if (!entry.waiver) {
       unwaivedDefects.push(entry);
@@ -157,6 +176,8 @@ export function evaluateGate(
     invalidEntries,
     acceptedWaivers,
     falsePositives,
+    otherPlatformEntries,
     asOf: today,
+    platform,
   };
 }

@@ -15,7 +15,12 @@ import { axeFindings, scriptedFindings, type ScriptedRecord } from "../../src/ga
 import { evaluateGate, type Baseline } from "../../src/gate/gate.ts";
 import { UI_URL } from "../../src/shop/api.ts";
 import { mergeStates } from "../../src/shop/findings.ts";
-import { walkShop } from "../../src/shop/walk.ts";
+import {
+  addProductToCart,
+  openCheckoutAtCart,
+  signedInShopper,
+  walkShop,
+} from "../../src/shop/walk.ts";
 
 const BASELINE_DATE = "2026-12-30";
 
@@ -68,16 +73,30 @@ test("the committed baseline passes against the live shop", async ({ page, reque
   const reflowHome = await reflow(page, "/");
   expect(reflowHome.passed, reflowHome.detail).toBe(true);
 
+  // The cart at 320 px: passes with the Windows fonts, overflows with the Linux ones (the CI
+  // runner), which is the one finding in the baseline scoped to a platform. Measured here so
+  // that the Linux run carries its key into the gate.
+  const shopper = await signedInShopper(page.context(), request);
+  await addProductToCart(page, shopper.product);
+  await openCheckoutAtCart(page);
+  add("cart", await reflow(page, "/checkout"));
+
   const current = [...axeFindings(merged.findings), ...scriptedFindings(records)];
   const baseline = JSON.parse(readFileSync("a11y/baseline.json", "utf8")) as Baseline;
-  const result = evaluateGate(current, baseline, BASELINE_DATE);
+  const platform = process.platform;
+  const applicable = baseline.entries.filter(
+    (entry) => entry.platform === undefined || entry.platform === platform,
+  );
+  const result = evaluateGate(current, baseline, BASELINE_DATE, platform);
 
   console.log(
     `GATE-SHOP ${JSON.stringify({
       asOf: result.asOf,
+      platform: result.platform,
       passed: result.passed,
       current: current.length,
       accepted: result.acceptedWaivers.length,
+      otherPlatform: result.otherPlatformEntries.length,
       new: result.newFindings.length,
       expired: result.expiredWaivers.length,
       stale: result.staleWaivers.length,
@@ -92,9 +111,9 @@ test("the committed baseline passes against the live shop", async ({ page, reque
   expect(result.passed).toBe(true);
 
   // Nothing in the baseline is forgotten and nothing in the shop is unaccounted for: the two key
-  // sets are the same.
+  // sets are the same, once the entries scoped to another platform are set aside.
   const currentKeys = new Set(current.map((finding) => finding.key));
-  const baselineKeys = new Set(baseline.entries.map((entry) => entry.key));
+  const baselineKeys = new Set(applicable.map((entry) => entry.key));
   expect([...baselineKeys].filter((key) => !currentKeys.has(key))).toEqual([]);
   expect(baselineKeys.size).toBe(currentKeys.size);
   expect(result.acceptedWaivers).toHaveLength(baselineKeys.size);
