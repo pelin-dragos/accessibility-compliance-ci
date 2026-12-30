@@ -20,7 +20,7 @@ import {
 import type { Occurrence, StateScan } from "./findings.ts";
 
 /* axe hands a selector path as nested arrays (one per frame); turn it into one stable string. */
-function describeTarget(raw: unknown): string {
+export function describeTarget(raw: unknown): string {
   if (!Array.isArray(raw)) return String(raw);
   return raw
     .map((part: unknown) => (Array.isArray(part) ? part.map(String).join(" ") : String(part)))

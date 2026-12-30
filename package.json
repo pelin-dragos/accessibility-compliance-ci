@@ -17,7 +17,9 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
-    "prepare": "simple-git-hooks"
+    "prepare": "simple-git-hooks",
+    "baseline": "node --experimental-strip-types scripts/baseline.ts",
+    "gate": "node --experimental-strip-types scripts/gate.ts"
   },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"

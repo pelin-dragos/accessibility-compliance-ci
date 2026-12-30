@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "written": "2026-12-29",
+  "conventions": {
+    "key": "axe: the fingerprint of stage 3 (sha256 of rule + selector path, 16 hex). scripted: sha256 of 'scripted\\0check\\0state\\0offender', 16 hex.",
+    "class": "defect = the tool is right and the application has the problem; false-positive = the tool is wrong and the entry documents why. Incomplete (needs review) results from axe are listed in docs/stage-3-scan.md and are not part of the gate."
+  },
+  "entries": [
+    {
+      "key": "c1eb7cb8b5df066c",
+      "kind": "axe",
+      "rule": "aria-hidden-focus",
+      "criterion": "4.1.2",
+      "class": "defect",
+      "note": "Header language selector is aria-hidden while it still contains focusable options; through the shared header it appears on all 15 states.",
+      "target": "#language",
+      "states": [
+        "cart",
+        "checkout-address",
+        "checkout-payment",
+        "confirmation",
+        "contact",
+        "home",
+        "menu-open",
+        "payment-success",
+        "product",
+        "register",
+        "register-errors",
+        "search-empty",
+        "search-results",
+        "sign-in",
+        "sign-in-error"
+      ]
+    },
+    {
+      "key": "81638790dbb817c5",
+      "kind": "axe",
+      "rule": "button-name",
+      "criterion": "4.1.2",
+      "class": "defect",
+      "note": "Icon-only button in the sign-in and registration forms has no accessible name; 4 states.",
+      "target": ".btn-outline-secondary",
+      "states": ["register", "register-errors", "sign-in", "sign-in-error"]
+    },
+    {
+      "key": "139b217ecd8fb8b5",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "phone-error: \"Phone is required.\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "2f460c2cd46f6665",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "city-error: \"City is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "4e87ec3f1e38664f",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "password-error: \"Password is required  Password must be m\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "50744eeccd0043c9",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "email-error: \"Email is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "6fb2312eac83b641",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "first-name-error: \"First name is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "7fcbf4628152eb53",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "postal_code-error: \"Postcode is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "918cf00cc453a658",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "last-name-error: \"Last name is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "976f6234714ad5ee",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "street-error: \"Street is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "b24a7494ecb12c99",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "state-error: \"State is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "cdb89989b11fa5e1",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "country-error: \"Country is required\" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "e751831b9b21c643",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "state": "register-errors",
+      "offender": "dob-error: \"Please enter a valid date in YYYY-MM-DD \" (no aria-describedby, no live region)"
+    },
+    {
+      "key": "16797ef944db34d8",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#email[data-test=email] expects autocomplete \"email\""
+    },
+    {
+      "key": "16d413cfdcf90502",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "contact",
+      "offender": "input#first_name[data-test=first-name] expects autocomplete \"given-name\""
+    },
+    {
+      "key": "363b9a6ef50d4ae0",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "contact",
+      "offender": "input#last_name[data-test=last-name] expects autocomplete \"family-name\""
+    },
+    {
+      "key": "36509086bf259df1",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#street[data-test=street] expects autocomplete \"street-address\""
+    },
+    {
+      "key": "66a1e8eb7c834fea",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#phone[data-test=phone] expects autocomplete \"tel\""
+    },
+    {
+      "key": "690a8cb5541c7366",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "contact",
+      "offender": "input#email[data-test=email] expects autocomplete \"email\""
+    },
+    {
+      "key": "6dbc09528843e189",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#state[data-test=state] expects autocomplete \"address-level1\""
+    },
+    {
+      "key": "9151213e0e21015d",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#postal_code[data-test=postal_code] expects autocomplete \"postal-code\""
+    },
+    {
+      "key": "926c3fa966a6b6e9",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#last_name[data-test=last-name] expects autocomplete \"family-name\""
+    },
+    {
+      "key": "a014ce305799bac7",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#first_name[data-test=first-name] expects autocomplete \"given-name\""
+    },
+    {
+      "key": "b298825207453942",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "select#country[data-test=country] \"Your country *Albania\u00c5land Isl\" expects autocomplete \"country\""
+    },
+    {
+      "key": "b5baa8144aa2bd9f",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "state": "register-errors",
+      "offender": "input#city[data-test=city] expects autocomplete \"address-level2\""
+    },
+    {
+      "key": "c7ae3e221888a218",
+      "kind": "axe",
+      "rule": "label-content-name-mismatch",
+      "criterion": "2.5.3",
+      "class": "defect",
+      "note": "The cart link in the header: its visible text is not part of the accessible name; 4 checkout states.",
+      "target": "a[data-test=\"nav-cart\"]",
+      "states": ["cart", "checkout-address", "checkout-payment", "payment-success"]
+    },
+    {
+      "key": "3bfa17f51bc4ca7f",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "target": "#passwordHelp > ul",
+      "states": ["register", "register-errors"]
+    },
+    {
+      "key": "42d843e9b2ba8b7d",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "target": ".checkbox:nth-child(4) > ul",
+      "states": ["home", "menu-open", "search-empty", "search-results"]
+    },
+    {
+      "key": "abac8c4cc4b4660f",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "target": ".checkbox:nth-child(2) > ul",
+      "states": ["home", "menu-open", "search-empty", "search-results"]
+    },
+    {
+      "key": "b2f2d351080debc6",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "target": ".checkbox:nth-child(3) > ul",
+      "states": ["home", "menu-open", "search-empty", "search-results"]
+    },
+    {
+      "key": "5a65af727074a7d3",
+      "kind": "scripted",
+      "rule": "non-text-contrast",
+      "criterion": "1.4.11",
+      "class": "defect",
+      "note": "Control boundary below 3:1: the sort select and the search input borders at 1.30:1, the clear-search button fill at 1.63:1 (Bootstrap default border #dee2e6 on white).",
+      "state": "home",
+      "offender": "select[data-test=sort] \"Name (A - Z)Name (Z - A)Price \" border contrast 1.30:1"
+    },
+    {
+      "key": "9f1a108a8028a691",
+      "kind": "scripted",
+      "rule": "non-text-contrast",
+      "criterion": "1.4.11",
+      "class": "defect",
+      "note": "Control boundary below 3:1: the sort select and the search input borders at 1.30:1, the clear-search button fill at 1.63:1 (Bootstrap default border #dee2e6 on white).",
+      "state": "home",
+      "offender": "button[data-test=search-reset] \"X\" fill contrast 1.63:1"
+    },
+    {
+      "key": "f4f50482997385b4",
+      "kind": "scripted",
+      "rule": "non-text-contrast",
+      "criterion": "1.4.11",
+      "class": "defect",
+      "note": "Control boundary below 3:1: the sort select and the search input borders at 1.30:1, the clear-search button fill at 1.63:1 (Bootstrap default border #dee2e6 on white).",
+      "state": "home",
+      "offender": "input#search-query[data-test=search-query] border contrast 1.30:1"
+    },
+    {
+      "key": "09f5bc80e04d7ef6",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "target": ".card:nth-child(3) > .card-body > a[large=\"\"][href=\"#\"]",
+      "states": ["product"]
+    },
+    {
+      "key": "564919ec07b5d58b",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "target": ".card:nth-child(4) > .card-body > a[large=\"\"][href=\"#\"]",
+      "states": ["product"]
+    },
+    {
+      "key": "adfbbdef1843203a",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "target": ".card:nth-child(1) > .card-body > a[large=\"\"][href=\"#\"]",
+      "states": ["product"]
+    },
+    {
+      "key": "dc7cdd2ccd14a5b4",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "target": ".card:nth-child(2) > .card-body > a[large=\"\"][href=\"#\"]",
+      "states": ["product"]
+    }
+  ]
+}

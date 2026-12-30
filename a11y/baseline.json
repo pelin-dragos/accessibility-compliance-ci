@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-30",
+  "entries": [
+    {
+      "key": "c1eb7cb8b5df066c",
+      "kind": "axe",
+      "rule": "aria-hidden-focus",
+      "criterion": "4.1.2",
+      "class": "defect",
+      "note": "Header language selector is aria-hidden while it still contains focusable options; through the shared header it appears on all 15 states.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect in the shared header language selector. The SUT is pinned by tag and never patched from this repo: the project measures and reports, it does not restyle the application under test. Re-check at expiry or when upstream ships a fix.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "81638790dbb817c5",
+      "kind": "axe",
+      "rule": "button-name",
+      "criterion": "4.1.2",
+      "class": "defect",
+      "note": "Icon-only button in the sign-in and registration forms has no accessible name; 4 states.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect: an icon-only button without an accessible name in the sign-in/registration forms. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "139b217ecd8fb8b5",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "2f460c2cd46f6665",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "4e87ec3f1e38664f",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "50744eeccd0043c9",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "6fb2312eac83b641",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "7fcbf4628152eb53",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "918cf00cc453a658",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "976f6234714ad5ee",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "b24a7494ecb12c99",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "cdb89989b11fa5e1",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "e751831b9b21c643",
+      "kind": "scripted",
+      "rule": "error-announcement",
+      "criterion": "3.3.1, 4.1.3",
+      "class": "defect",
+      "note": "Registration errors are visible but neither tied to their field with aria-describedby nor placed in a live region.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "16797ef944db34d8",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "16d413cfdcf90502",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "363b9a6ef50d4ae0",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "36509086bf259df1",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "66a1e8eb7c834fea",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "690a8cb5541c7366",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "6dbc09528843e189",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "9151213e0e21015d",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "926c3fa966a6b6e9",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "a014ce305799bac7",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "b298825207453942",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "b5baa8144aa2bd9f",
+      "kind": "scripted",
+      "rule": "input-purpose",
+      "criterion": "1.3.5",
+      "class": "defect",
+      "note": "Form field collecting user data without its autocomplete token (WCAG 1.3.5); list of fields in the offenders.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "c7ae3e221888a218",
+      "kind": "axe",
+      "rule": "label-content-name-mismatch",
+      "criterion": "2.5.3",
+      "class": "defect",
+      "note": "The cart link in the header: its visible text is not part of the accessible name; 4 checkout states.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect in the header cart link. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "3bfa17f51bc4ca7f",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "42d843e9b2ba8b7d",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "abac8c4cc4b4660f",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "b2f2d351080debc6",
+      "kind": "axe",
+      "rule": "list",
+      "criterion": "1.3.1",
+      "class": "defect",
+      "note": "A list drawn with children that are not <li> (filter checkbox lists on the home page; the password-help list on registration); 1.3.1.",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 markup: lists whose children are not <li>. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "5a65af727074a7d3",
+      "kind": "scripted",
+      "rule": "non-text-contrast",
+      "criterion": "1.4.11",
+      "class": "defect",
+      "note": "Control boundary below 3:1: the sort select and the search input borders at 1.30:1, the clear-search button fill at 1.63:1 (Bootstrap default border #dee2e6 on white).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "9f1a108a8028a691",
+      "kind": "scripted",
+      "rule": "non-text-contrast",
+      "criterion": "1.4.11",
+      "class": "defect",
+      "note": "Control boundary below 3:1: the sort select and the search input borders at 1.30:1, the clear-search button fill at 1.63:1 (Bootstrap default border #dee2e6 on white).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "f4f50482997385b4",
+      "kind": "scripted",
+      "rule": "non-text-contrast",
+      "criterion": "1.4.11",
+      "class": "defect",
+      "note": "Control boundary below 3:1: the sort select and the search input borders at 1.30:1, the clear-search button fill at 1.63:1 (Bootstrap default border #dee2e6 on white).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "09f5bc80e04d7ef6",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "564919ec07b5d58b",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "adfbbdef1843203a",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    },
+    {
+      "key": "dc7cdd2ccd14a5b4",
+      "kind": "axe",
+      "rule": "target-size",
+      "criterion": "2.5.8",
+      "class": "defect",
+      "note": "Product card links smaller than 24x24 CSS px on the product page (2.5.8, new in WCAG 2.2).",
+      "waiver": {
+        "owner": "Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0",
+        "reason": "Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.",
+        "expires": "2027-06-30"
+      }
+    }
+  ]
+}
