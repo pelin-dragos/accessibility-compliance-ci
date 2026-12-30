@@ -16,6 +16,7 @@ fails on anything new.
 - [`docs/stage-3-scan.md`](docs/stage-3-scan.md) — the fifteen shop states, the findings, the scripted checks
 - [`docs/stage-4-gate.md`](docs/stage-4-gate.md) — triage, waivers, baseline and the gate
 - [`docs/stage-5-report.md`](docs/stage-5-report.md) — the conformance report and the evidence bundle
+- [`docs/stage-6-ci.md`](docs/stage-6-ci.md) — what CI runs, what was measured on the runners, and the finding CI uncovered
 - [`docs/ci-cd.md`](docs/ci-cd.md) — the workflow, the branch rules and what was measured on GitHub's runners
 
 The full onboarding guide (what it checks, what it does NOT check and why, how to run it, how to

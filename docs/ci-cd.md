@@ -58,13 +58,28 @@ the `gh-pages` branch is replaced on every publish.
 
 ## Measured on GitHub's runners
 
-Filled in after the first runs; see the log of project 19 in `ROADMAP.md`.
+Measured on the green run 52780595008 (push to `main`, 2026-12-30, Ubuntu runner):
+
+- `static` job: **1 min 07 s** (install, browser, lint, types, format, the lab 44 tests, gate
+  logic, planted proof, report units).
+- `shop` job: **4 min 03 s** (npm ci, browser, Toolshop built and seeded from the pinned tag,
+  the engine and the gate against the live shop, `npm run report`, `npm run gate`).
+- `publish` job: **7 s**.
+- whole run: about **5 min 45 s** from start to last job done.
+
+Two things learned on the runners, both written into `docs/stage-6-ci.md`: the first attempt
+failed on `S-07 reflow` because the cart table overflows 320 px with the Linux fonts (fixed with
+a platform-scoped baseline entry and a stable offender label), and one later attempt hung in
+`Start Toolshop` for more than twenty minutes and finished normally on re-run (hosted-runner
+flakiness).
 
 ## Known limits
 
 - The report history on Pages has one row per published run: `a11y/history.json` is not committed
-  by CI, the workflow regenerates the snapshot of the day it runs. The trend table in the
-  published report therefore grows per run only as far as the snapshots shipped in the branch
-  (the committed history file).
+  by CI, the workflow regenerates the snapshot of the day it runs (in memory, in the job), so the
+  published trend table shows the CI snapshot while the committed file keeps the local snapshot.
 - The gate is not a required check on its own: it runs inside the `Shop, report and gate` job
   after the report step, so a failed gate fails that job.
+- The plugin-free publish step replaces `gh-pages` on every publish: only the latest report is
+  available at the URL.
+- The nightly run (02:37 UTC) has not fired yet at the time of writing.
