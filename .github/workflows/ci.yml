@@ -1,0 +1,159 @@
+name: CI
+
+# One workflow for pull requests, merges to main and the nightly run.
+# - pull requests: the static job first (lint, types, format, the lab, the gate logic, the report
+#   unit tests), then the shop job: Toolshop built from its pinned tag, the journey scan, the
+#   scripted checks, the conformance report and the gate against the committed baseline.
+# - main and nightly: the same two jobs; on top of that the report bundle is pushed to the
+#   gh-pages branch, which is what GitHub Pages serves. Pull requests never publish.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "37 2 * * *" # nightly, 02:37 UTC (off the hour, when runners are less busy)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  # A newer push to a pull request makes the older run pointless; a run on main is never
+  # cancelled, so every merge keeps its own result and report.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  static:
+    name: Lint, types, format and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CI: "true"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Cache the browser
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Install the browser and its system libraries
+        run: npx playwright install --with-deps chromium
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run format:check
+      - name: Lab (axe and scripted checks), gate logic, planted proof and report unit tests
+        # No Docker here: the lab pages are static files and every other test in this list is
+        # pure logic, so the fast job gives a verdict before the shop is even built.
+        run: npx playwright test tests/lab tests/gate/gate.spec.ts tests/gate/gate-planted.spec.ts tests/report --reporter=list
+      - name: Keep traces of what failed
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: failure-evidence-static
+          path: test-results/
+          retention-days: 14
+          if-no-files-found: ignore
+
+  shop:
+    name: Shop, report and gate
+    needs: [static]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CI: "true"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Cache the browser
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Install the browser and its system libraries
+        run: npx playwright install --with-deps chromium
+      - name: Start Toolshop (API, database, UI) from its pinned tag
+        run: npm run stack:up
+      - name: Journey scan, scripted checks and the gate against the live shop
+        run: npx playwright test tests/engine tests/gate/gate-shop.spec.ts --reporter=list,html
+      - name: Conformance report (also re-measures the lab and records the history snapshot)
+        run: npm run report
+      - name: Gate against the committed baseline
+        run: npm run gate
+      - name: Container logs
+        if: failure()
+        run: docker compose -f docker/compose.yml logs --no-color --tail=300 > container-logs.txt
+      - name: Keep traces, reports and logs of what failed
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: failure-evidence-shop
+          path: |
+            test-results/
+            container-logs.txt
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Assemble the published site
+        run: |
+          set -euo pipefail
+          mkdir -p site/evidence site/tests
+          cp reports/conformance.html site/index.html
+          cp reports/evidence/*.png site/evidence/
+          cp -r playwright-report/. site/tests/
+      - name: Keep the report bundle
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: report-bundle
+          path: |
+            site/
+            reports/
+          retention-days: 14
+          if-no-files-found: error
+      - name: Stop the stack
+        if: always()
+        run: docker compose -f docker/compose.yml down --volumes --remove-orphans
+
+  publish:
+    name: Publish the report
+    # Pull requests never publish; they only keep the artifact above.
+    if: ${{ github.event_name != 'pull_request' && !cancelled() }}
+    needs: [shop]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # pushes the report to the gh-pages branch, nothing else
+    concurrency:
+      group: pages-publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: report-bundle
+          path: bundle
+      - name: Publish to the gh-pages branch
+        run: |
+          set -euo pipefail
+          git init --initial-branch=gh-pages pages
+          cd pages
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          cp -r ../bundle/site/. .
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit -m "report: ${GITHUB_SHA::7} (${GITHUB_EVENT_NAME})"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # Only the latest report is kept, so the branch is replaced rather than extended.
+          git push --force origin HEAD:gh-pages
+        env:
+          GH_TOKEN: ${{ github.token }}

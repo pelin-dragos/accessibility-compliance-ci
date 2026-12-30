@@ -12,3 +12,5 @@ coverage/
 .metrics/
 # Generated scan reports (rebuilt on every run; numbers land in docs/)
 reports/
+# The published site assembled by CI from reports/ and playwright-report/
+site/
