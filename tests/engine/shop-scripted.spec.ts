@@ -184,7 +184,9 @@ test("S-07 reflow at 320 px on home, product, cart and sign-in", async ({ page, 
     record("S-07", "sign-in", await reflow(page, "/auth/login")),
   ];
   // Measured: all four pages fit 320 CSS px with no horizontal scroll.
-  for (const outcome of outcomes) expect(outcome.passed, outcome.detail).toBe(true);
+  for (const outcome of outcomes) {
+    expect(outcome.passed, `${outcome.detail} [${outcome.offenders.join("; ")}]`).toBe(true);
+  }
 });
 
 test("S-08 text spacing and resized text on home and the address step", async ({

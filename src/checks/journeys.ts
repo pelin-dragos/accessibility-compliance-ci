@@ -83,7 +83,7 @@ export async function reflow(page: Page, path: string): Promise<CheckOutcome> {
   return {
     check: "reflow",
     passed: !overflow.wide,
-    detail: `at 320 px: scrollWidth ${String(overflow.scrollWidth)} against viewport ${String(overflow.width)}`,
+    detail: `at 320 px on ${path}: scrollWidth ${String(overflow.scrollWidth)} against viewport ${String(overflow.width)}`,
     offenders: overflow.offenders,
   };
 }
