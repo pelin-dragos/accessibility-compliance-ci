@@ -14,6 +14,8 @@ export interface Occurrence {
   readonly help: string;
   /** The selector path axe used for the element, joined with " >>> ". */
   readonly target: string;
+  /** The element's DOM as axe saw it (trimmed), the first piece of evidence. */
+  readonly html: string;
 }
 
 export interface StateScan {
@@ -33,6 +35,8 @@ export interface Finding {
   readonly targets: readonly string[];
   readonly states: readonly string[];
   readonly occurrences: number;
+  /** The DOM of the first element seen, for the evidence bundle. */
+  readonly html: string;
 }
 
 export function fingerprint(rule: string, target: string): string {
@@ -62,6 +66,7 @@ export function mergeStates(states: readonly StateScan[]): MergedScan {
       targets: Set<string>;
       states: Set<string>;
       occurrences: number;
+      html: string;
     }
   >();
   let rawOccurrences = 0;
@@ -84,6 +89,7 @@ export function mergeStates(states: readonly StateScan[]): MergedScan {
           targets: new Set([occurrence.target]),
           states: new Set([state.id]),
           occurrences: 1,
+          html: occurrence.html,
         });
       }
     }
@@ -99,6 +105,7 @@ export function mergeStates(states: readonly StateScan[]): MergedScan {
       targets: [...value.targets].sort(),
       states: [...value.states].sort(),
       occurrences: value.occurrences,
+      html: value.html,
     }))
     .sort((a, b) => a.rule.localeCompare(b.rule) || a.fingerprint.localeCompare(b.fingerprint));
 

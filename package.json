@@ -19,7 +19,8 @@
     "typecheck": "tsc --noEmit",
     "prepare": "simple-git-hooks",
     "baseline": "node --experimental-strip-types scripts/baseline.ts",
-    "gate": "node --experimental-strip-types scripts/gate.ts"
+    "gate": "node --experimental-strip-types scripts/gate.ts",
+    "report": "node --experimental-strip-types scripts/report.ts"
   },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"

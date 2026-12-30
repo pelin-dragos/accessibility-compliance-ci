@@ -21,7 +21,8 @@ test("the journey reaches every state and the merged findings hold together", as
 }) => {
   test.setTimeout(240_000);
 
-  const states = await walkShop(page, request);
+  mkdirSync("reports/evidence", { recursive: true });
+  const states = await walkShop(page, request, { evidenceDir: "reports/evidence" });
   const merged = mergeStates(states);
 
   mkdirSync("reports", { recursive: true });

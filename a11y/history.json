@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "date": "2026-12-30",
+      "keys": [
+        "c1eb7cb8b5df066c",
+        "81638790dbb817c5",
+        "c7ae3e221888a218",
+        "3bfa17f51bc4ca7f",
+        "42d843e9b2ba8b7d",
+        "abac8c4cc4b4660f",
+        "b2f2d351080debc6",
+        "09f5bc80e04d7ef6",
+        "564919ec07b5d58b",
+        "adfbbdef1843203a",
+        "dc7cdd2ccd14a5b4",
+        "5a65af727074a7d3",
+        "f4f50482997385b4",
+        "9f1a108a8028a691",
+        "6fb2312eac83b641",
+        "918cf00cc453a658",
+        "e751831b9b21c643",
+        "976f6234714ad5ee",
+        "7fcbf4628152eb53",
+        "2f460c2cd46f6665",
+        "b24a7494ecb12c99",
+        "cdb89989b11fa5e1",
+        "139b217ecd8fb8b5",
+        "50744eeccd0043c9",
+        "4e87ec3f1e38664f",
+        "a014ce305799bac7",
+        "926c3fa966a6b6e9",
+        "36509086bf259df1",
+        "9151213e0e21015d",
+        "b5baa8144aa2bd9f",
+        "6dbc09528843e189",
+        "b298825207453942",
+        "66a1e8eb7c834fea",
+        "16797ef944db34d8",
+        "16d413cfdcf90502",
+        "363b9a6ef50d4ae0",
+        "690a8cb5541c7366"
+      ],
+      "uniqueFindings": 37,
+      "occurrences": 67,
+      "failedCriteria": 8,
+      "gatePassed": true
+    }
+  ]
+}
