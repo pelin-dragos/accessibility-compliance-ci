@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Accessibility conformance report — 2027-01-02</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { font: 14px/1.45 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #16181d; margin: 0 auto; max-width: 1180px; padding: 24px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; border-bottom: 2px solid #16181d; padding-bottom: 4px; }
+  h3 { font-size: 15px; margin: 16px 0 6px; }
+  small { color: #4a4f5a; }
+  code, pre { font-family: ui-monospace, Consolas, "Cascadia Mono", monospace; font-size: 12px; }
+  pre { margin: 4px 0 0; padding: 4px 6px; background: #f4f5f7; border: 1px solid #d9dce2; white-space: pre-wrap; word-break: break-all; max-height: 80px; overflow: hidden; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; }
+  th, td { border: 1px solid #c9cdd4; padding: 4px 6px; vertical-align: top; text-align: left; }
+  th { background: #eef0f3; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+  tr { page-break-inside: avoid; }
+  .verdict { border: 2px solid #16181d; padding: 12px 16px; margin: 14px 0; }
+  .verdict strong { font-size: 16px; }
+  .pass { color: #0a6b2d; font-weight: 600; }
+  .fail { color: #a1121b; font-weight: 600; }
+  tr.st-fail td { background: #fdf1f1; }
+  tr.st-pass td:nth-child(6) { color: #0a6b2d; }
+  tr.st-manual td:nth-child(6) { color: #6b5200; }
+  .sev-critical { color: #a1121b; font-weight: 600; }
+  .sev-serious { color: #b3420a; }
+  .sev-moderate { color: #6b5200; }
+  .sev-minor { color: #35404f; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  @media print {
+    body { padding: 0; max-width: none; font-size: 11px; }
+    h2 { page-break-after: avoid; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<h1>Accessibility conformance report</h1>
+<p><strong>Subject:</strong> Toolshop 2.0 practice shop (upstream testsmith-io/practice-software-testing, tag 2.0, commit fbe6d41)<br />
+<strong>Standard:</strong> WCAG 2.2 Level AA · <strong>Mapping:</strong> EN 301 549: clause 9.&lt;criterion&gt;; V3.2.1 for WCAG 2.1 criteria, V4.1.1 for the six WCAG 2.2 criteria<br />
+<strong>Report date:</strong> 2027-01-02</p>
+
+<div class="verdict">
+  <strong class="pass">Gate: PASS</strong> —
+  38 open finding(s), 38 under a waiver (latest expiry 2027-06-30).<br />
+  <strong>Criteria:</strong> 55 in scope —
+  9 fail, 24 pass (automated), 22 manual check.<br />
+  <strong>By severity:</strong> critical 0, serious 14, moderate 16, minor 8.<br />
+  <strong>Evidence:</strong> 11 DOM snippet(s), 15 state screenshot(s) in the <code>evidence/</code> folder.
+</div>
+
+<h2>1. Criteria (WCAG 2.2 A/AA, EN 301 549 clause)</h2>
+<p><small>A criterion is <em>fail</em> when at least one finding maps to it, <em>pass (automated)</em> when an automated method ran and found nothing, <em>manual check</em> when no automated method exists. A waived finding is still a failure of its criterion.</small></p>
+<table>
+<thead><tr><th>Criterion</th><th>Name</th><th>Level</th><th>EN 301 549</th><th>Automated method</th><th>Status</th><th>Severity</th></tr></thead>
+<tbody>
+<tr class="st-pass">
+    <td>1.1.1</td>
+    <td>Non-text Content</td>
+    <td>A</td>
+    <td>9.1.1.1</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.2.1</td>
+    <td>Audio-only and Video-only (Prerecorded)</td>
+    <td>A</td>
+    <td>9.1.2.1</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.2.2</td>
+    <td>Captions (Prerecorded)</td>
+    <td>A</td>
+    <td>9.1.2.2</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>1.2.3</td>
+    <td>Audio Description or Media Alternative (Prerecorded)</td>
+    <td>A</td>
+    <td>9.1.2.3</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>1.3.1</td>
+    <td>Info and Relationships</td>
+    <td>A</td>
+    <td>9.1.3.1</td>
+    <td>axe</td>
+    <td>fail</td>
+    <td>minor</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.3.2</td>
+    <td>Meaningful Sequence</td>
+    <td>A</td>
+    <td>9.1.3.2</td>
+    <td>scripted: reading-order</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>1.3.3</td>
+    <td>Sensory Characteristics</td>
+    <td>A</td>
+    <td>9.1.3.3</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.4.1</td>
+    <td>Use of Color</td>
+    <td>A</td>
+    <td>9.1.4.1</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.4.2</td>
+    <td>Audio Control</td>
+    <td>A</td>
+    <td>9.1.4.2</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.1.1</td>
+    <td>Keyboard</td>
+    <td>A</td>
+    <td>9.2.1.1</td>
+    <td>axe; scripted: keyboard-checkout; scripted: keyboard-reachable</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.1.2</td>
+    <td>No Keyboard Trap</td>
+    <td>A</td>
+    <td>9.2.1.2</td>
+    <td>scripted: no-keyboard-trap</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.1.4</td>
+    <td>Character Key Shortcuts</td>
+    <td>A</td>
+    <td>9.2.1.4</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.2.1</td>
+    <td>Timing Adjustable</td>
+    <td>A</td>
+    <td>9.2.2.1</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.2.2</td>
+    <td>Pause, Stop, Hide</td>
+    <td>A</td>
+    <td>9.2.2.2</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.3.1</td>
+    <td>Three Flashes or Below Threshold</td>
+    <td>A</td>
+    <td>9.2.3.1</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.1</td>
+    <td>Bypass Blocks</td>
+    <td>A</td>
+    <td>9.2.4.1</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.2</td>
+    <td>Page Titled</td>
+    <td>A</td>
+    <td>9.2.4.2</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.3</td>
+    <td>Focus Order</td>
+    <td>A</td>
+    <td>9.2.4.3</td>
+    <td>scripted: focus-order</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.4</td>
+    <td>Link Purpose (In Context)</td>
+    <td>A</td>
+    <td>9.2.4.4</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.5.1</td>
+    <td>Pointer Gestures</td>
+    <td>A</td>
+    <td>9.2.5.1</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.5.2</td>
+    <td>Pointer Cancellation</td>
+    <td>A</td>
+    <td>9.2.5.2</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>2.5.3</td>
+    <td>Label in Name</td>
+    <td>A</td>
+    <td>9.2.5.3</td>
+    <td>axe</td>
+    <td>fail</td>
+    <td>serious</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.5.4</td>
+    <td>Motion Actuation</td>
+    <td>A</td>
+    <td>9.2.5.4</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>3.1.1</td>
+    <td>Language of Page</td>
+    <td>A</td>
+    <td>9.3.1.1</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.2.1</td>
+    <td>On Focus</td>
+    <td>A</td>
+    <td>9.3.2.1</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.2.2</td>
+    <td>On Input</td>
+    <td>A</td>
+    <td>9.3.2.2</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>3.3.1</td>
+    <td>Error Identification</td>
+    <td>A</td>
+    <td>9.3.3.1</td>
+    <td>scripted: error-announcement</td>
+    <td>fail</td>
+    <td>serious</td>
+  </tr>
+<tr class="st-pass">
+    <td>3.3.2</td>
+    <td>Labels or Instructions</td>
+    <td>A</td>
+    <td>9.3.3.2</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>4.1.2</td>
+    <td>Name, Role, Value</td>
+    <td>A</td>
+    <td>9.4.1.2</td>
+    <td>axe</td>
+    <td>fail</td>
+    <td>serious</td>
+  </tr>
+<tr class="st-manual">
+    <td>1.2.4</td>
+    <td>Captions (Live)</td>
+    <td>AA</td>
+    <td>9.1.2.4</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>1.2.5</td>
+    <td>Audio Description (Prerecorded)</td>
+    <td>AA</td>
+    <td>9.1.2.5</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.3.4</td>
+    <td>Orientation</td>
+    <td>AA</td>
+    <td>9.1.3.4</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>1.3.5</td>
+    <td>Identify Input Purpose</td>
+    <td>AA</td>
+    <td>9.1.3.5</td>
+    <td>axe; scripted: input-purpose</td>
+    <td>fail</td>
+    <td>moderate</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.4.3</td>
+    <td>Contrast (Minimum)</td>
+    <td>AA</td>
+    <td>9.1.4.3</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.4.4</td>
+    <td>Resize Text</td>
+    <td>AA</td>
+    <td>9.1.4.4</td>
+    <td>axe; scripted: resize-text</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>1.4.5</td>
+    <td>Images of Text</td>
+    <td>AA</td>
+    <td>9.1.4.5</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>1.4.10</td>
+    <td>Reflow</td>
+    <td>AA</td>
+    <td>9.1.4.10</td>
+    <td>scripted: reflow</td>
+    <td>fail</td>
+    <td>moderate</td>
+  </tr>
+<tr class="st-fail">
+    <td>1.4.11</td>
+    <td>Non-text Contrast</td>
+    <td>AA</td>
+    <td>9.1.4.11</td>
+    <td>scripted: non-text-contrast</td>
+    <td>fail</td>
+    <td>moderate</td>
+  </tr>
+<tr class="st-pass">
+    <td>1.4.12</td>
+    <td>Text Spacing</td>
+    <td>AA</td>
+    <td>9.1.4.12</td>
+    <td>axe; scripted: text-spacing</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>1.4.13</td>
+    <td>Content on Hover or Focus</td>
+    <td>AA</td>
+    <td>9.1.4.13</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.4.5</td>
+    <td>Multiple Ways</td>
+    <td>AA</td>
+    <td>9.2.4.5</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.6</td>
+    <td>Headings and Labels</td>
+    <td>AA</td>
+    <td>9.2.4.6</td>
+    <td>scripted: heading-text</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.7</td>
+    <td>Focus Visible</td>
+    <td>AA</td>
+    <td>9.2.4.7</td>
+    <td>scripted: focus-visible</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-pass">
+    <td>2.4.11</td>
+    <td>Focus Not Obscured (Minimum)</td>
+    <td>AA</td>
+    <td>9.2.4.11 <small>(v4.1.1 only (WCAG 2.2))</small></td>
+    <td>scripted: focus-not-obscured</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>2.5.7</td>
+    <td>Dragging Movements</td>
+    <td>AA</td>
+    <td>9.2.5.7 <small>(v4.1.1 only (WCAG 2.2))</small></td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>2.5.8</td>
+    <td>Target Size (Minimum)</td>
+    <td>AA</td>
+    <td>9.2.5.8 <small>(v4.1.1 only (WCAG 2.2))</small></td>
+    <td>axe</td>
+    <td>fail</td>
+    <td>minor</td>
+  </tr>
+<tr class="st-pass">
+    <td>3.1.2</td>
+    <td>Language of Parts</td>
+    <td>AA</td>
+    <td>9.3.1.2</td>
+    <td>axe</td>
+    <td>pass (automated)</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.2.3</td>
+    <td>Consistent Navigation</td>
+    <td>AA</td>
+    <td>9.3.2.3</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.2.4</td>
+    <td>Consistent Identification</td>
+    <td>AA</td>
+    <td>9.3.2.4</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.2.6</td>
+    <td>Consistent Help</td>
+    <td>AA</td>
+    <td>9.3.2.6 <small>(v4.1.1 only (WCAG 2.2))</small></td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.3.3</td>
+    <td>Error Suggestion</td>
+    <td>AA</td>
+    <td>9.3.3.3</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.3.4</td>
+    <td>Error Prevention (Legal, Financial, Data)</td>
+    <td>AA</td>
+    <td>9.3.3.4</td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.3.7</td>
+    <td>Redundant Entry</td>
+    <td>AA</td>
+    <td>9.3.3.7 <small>(v4.1.1 only (WCAG 2.2))</small></td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-manual">
+    <td>3.3.8</td>
+    <td>Accessible Authentication (Minimum)</td>
+    <td>AA</td>
+    <td>9.3.3.8 <small>(v4.1.1 only (WCAG 2.2))</small></td>
+    <td>—</td>
+    <td>manual check</td>
+    <td>—</td>
+  </tr>
+<tr class="st-fail">
+    <td>4.1.3</td>
+    <td>Status Messages</td>
+    <td>AA</td>
+    <td>9.4.1.3</td>
+    <td>scripted: error-announcement; scripted: status-announced-action</td>
+    <td>fail</td>
+    <td>serious</td>
+  </tr>
+</tbody>
+</table>
+
+<h2>2. Findings and evidence</h2>
+<table>
+<thead><tr><th>Key</th><th>Rule / check</th><th>Criterion</th><th>Severity</th><th>States</th><th>Detail and DOM</th><th>Seen</th><th>Decision</th></tr></thead>
+<tbody>
+<tr>
+    <td><code>c1eb7cb8b5df066c</code></td>
+    <td><strong>aria-hidden-focus</strong><br /><small>axe</small></td>
+    <td>4.1.2<br /><small>Name, Role, Value</small></td>
+    <td class="sev-serious">serious<br /><small>The header language selector keeps focusable options inside an aria-hidden region on every page: a screen-reader user meets controls that are hidden from the accessibility tree. The purchase is still possible.</small></td>
+    <td>cart, checkout-address, checkout-payment, confirmation +11<br /><small>15 occurrence(s)</small></td>
+    <td><small>ARIA hidden element must not be focusable or contain focusable elements</small><br /><code>#language</code><pre>&lt;button _ngcontent-ng-c1334646923=&quot;&quot; id=&quot;language&quot; type=&quot;button&quot; data-test=&quot;language-select&quot; aria-hidden=&quot;true&quot; data-bs-toggle=&quot;dropdown&quot; aria-expanded=&quot;false&quot; class=&quot;btn nav-link dropdown-toggle&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect in the shared header language selector. The SUT is pinned by tag and never patched from this repo: the project measures and reports, it does not restyle the application under test. Re-check at expiry or when upstream ships a fix.</small></small></td>
+  </tr>
+<tr>
+    <td><code>81638790dbb817c5</code></td>
+    <td><strong>button-name</strong><br /><small>axe</small></td>
+    <td>4.1.2<br /><small>Name, Role, Value</small></td>
+    <td class="sev-serious">serious<br /><small>An icon-only button in the sign-in and registration forms has no accessible name: a screen-reader user cannot tell what the control does.</small></td>
+    <td>register, register-errors, sign-in, sign-in-error<br /><small>4 occurrence(s)</small></td>
+    <td><small>Buttons must have discernible text</small><br /><code>.btn-outline-secondary</code><pre>&lt;button type=&quot;button&quot; class=&quot;btn btn-outline-secondary&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect: an icon-only button without an accessible name in the sign-in/registration forms. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>c7ae3e221888a218</code></td>
+    <td><strong>label-content-name-mismatch</strong><br /><small>axe</small></td>
+    <td>2.5.3<br /><small>Label in Name</small></td>
+    <td class="sev-serious">serious<br /><small>The header cart link&#39;s visible text is not part of its accessible name: voice control users cannot reach it by the words they see.</small></td>
+    <td>cart, checkout-address, checkout-payment, payment-success<br /><small>4 occurrence(s)</small></td>
+    <td><small>Elements must have their visible text as part of their accessible name</small><br /><code>a[data-test=&quot;nav-cart&quot;]</code><pre>&lt;a _ngcontent-ng-c1334646923=&quot;&quot; data-test=&quot;nav-cart&quot; aria-label=&quot;cart&quot; routerlink=&quot;/checkout&quot; class=&quot;nav-link&quot; href=&quot;/checkout&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect in the header cart link. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>3bfa17f51bc4ca7f</code></td>
+    <td><strong>list</strong><br /><small>axe</small></td>
+    <td>1.3.1<br /><small>Info and Relationships</small></td>
+    <td class="sev-minor">minor<br /><small>Lists drawn with children that are not list items: the structure is announced wrongly but every item stays reachable.</small></td>
+    <td>register, register-errors<br /><small>2 occurrence(s)</small></td>
+    <td><small>&lt;ul&gt; and &lt;ol&gt; must only directly contain &lt;li&gt;, &lt;script&gt; or &lt;template&gt; elements</small><br /><code>#passwordHelp &gt; ul</code><pre>&lt;ul _ngcontent-ng-c1437189899=&quot;&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 markup: lists whose children are not &lt;li&gt;. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>42d843e9b2ba8b7d</code></td>
+    <td><strong>list</strong><br /><small>axe</small></td>
+    <td>1.3.1<br /><small>Info and Relationships</small></td>
+    <td class="sev-minor">minor<br /><small>Lists drawn with children that are not list items: the structure is announced wrongly but every item stays reachable.</small></td>
+    <td>home, menu-open, search-empty, search-results<br /><small>4 occurrence(s)</small></td>
+    <td><small>&lt;ul&gt; and &lt;ol&gt; must only directly contain &lt;li&gt;, &lt;script&gt; or &lt;template&gt; elements</small><br /><code>.checkbox:nth-child(4) &gt; ul</code><pre>&lt;ul _ngcontent-ng-c3901630365=&quot;&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 markup: lists whose children are not &lt;li&gt;. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>abac8c4cc4b4660f</code></td>
+    <td><strong>list</strong><br /><small>axe</small></td>
+    <td>1.3.1<br /><small>Info and Relationships</small></td>
+    <td class="sev-minor">minor<br /><small>Lists drawn with children that are not list items: the structure is announced wrongly but every item stays reachable.</small></td>
+    <td>home, menu-open, search-empty, search-results<br /><small>4 occurrence(s)</small></td>
+    <td><small>&lt;ul&gt; and &lt;ol&gt; must only directly contain &lt;li&gt;, &lt;script&gt; or &lt;template&gt; elements</small><br /><code>.checkbox:nth-child(2) &gt; ul</code><pre>&lt;ul _ngcontent-ng-c3901630365=&quot;&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 markup: lists whose children are not &lt;li&gt;. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>b2f2d351080debc6</code></td>
+    <td><strong>list</strong><br /><small>axe</small></td>
+    <td>1.3.1<br /><small>Info and Relationships</small></td>
+    <td class="sev-minor">minor<br /><small>Lists drawn with children that are not list items: the structure is announced wrongly but every item stays reachable.</small></td>
+    <td>home, menu-open, search-empty, search-results<br /><small>4 occurrence(s)</small></td>
+    <td><small>&lt;ul&gt; and &lt;ol&gt; must only directly contain &lt;li&gt;, &lt;script&gt; or &lt;template&gt; elements</small><br /><code>.checkbox:nth-child(3) &gt; ul</code><pre>&lt;ul _ngcontent-ng-c3901630365=&quot;&quot;&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 markup: lists whose children are not &lt;li&gt;. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>09f5bc80e04d7ef6</code></td>
+    <td><strong>target-size</strong><br /><small>axe</small></td>
+    <td>2.5.8<br /><small>Target Size (Minimum)</small></td>
+    <td class="sev-minor">minor<br /><small>Product card links below 24x24 CSS px: more precision needed on touch; the link still works with enough accuracy.</small></td>
+    <td>product<br /><small>1 occurrence(s)</small></td>
+    <td><small>All touch targets must be 24px large, or leave sufficient space</small><br /><code>.card:nth-child(3) &gt; .card-body &gt; a[large=&quot;&quot;][href=&quot;#&quot;]</code><pre>&lt;a _ngcontent-ng-c1676758761=&quot;&quot; href=&quot;#&quot; large=&quot;&quot;&gt;More information&lt;/a&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>564919ec07b5d58b</code></td>
+    <td><strong>target-size</strong><br /><small>axe</small></td>
+    <td>2.5.8<br /><small>Target Size (Minimum)</small></td>
+    <td class="sev-minor">minor<br /><small>Product card links below 24x24 CSS px: more precision needed on touch; the link still works with enough accuracy.</small></td>
+    <td>product<br /><small>1 occurrence(s)</small></td>
+    <td><small>All touch targets must be 24px large, or leave sufficient space</small><br /><code>.card:nth-child(4) &gt; .card-body &gt; a[large=&quot;&quot;][href=&quot;#&quot;]</code><pre>&lt;a _ngcontent-ng-c1676758761=&quot;&quot; href=&quot;#&quot; large=&quot;&quot;&gt;More information&lt;/a&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>adfbbdef1843203a</code></td>
+    <td><strong>target-size</strong><br /><small>axe</small></td>
+    <td>2.5.8<br /><small>Target Size (Minimum)</small></td>
+    <td class="sev-minor">minor<br /><small>Product card links below 24x24 CSS px: more precision needed on touch; the link still works with enough accuracy.</small></td>
+    <td>product<br /><small>1 occurrence(s)</small></td>
+    <td><small>All touch targets must be 24px large, or leave sufficient space</small><br /><code>.card:nth-child(1) &gt; .card-body &gt; a[large=&quot;&quot;][href=&quot;#&quot;]</code><pre>&lt;a _ngcontent-ng-c1676758761=&quot;&quot; href=&quot;#&quot; large=&quot;&quot;&gt;More information&lt;/a&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>dc7cdd2ccd14a5b4</code></td>
+    <td><strong>target-size</strong><br /><small>axe</small></td>
+    <td>2.5.8<br /><small>Target Size (Minimum)</small></td>
+    <td class="sev-minor">minor<br /><small>Product card links below 24x24 CSS px: more precision needed on touch; the link still works with enough accuracy.</small></td>
+    <td>product<br /><small>1 occurrence(s)</small></td>
+    <td><small>All touch targets must be 24px large, or leave sufficient space</small><br /><code>.card:nth-child(2) &gt; .card-body &gt; a[large=&quot;&quot;][href=&quot;#&quot;]</code><pre>&lt;a _ngcontent-ng-c1676758761=&quot;&quot; href=&quot;#&quot; large=&quot;&quot;&gt;More information&lt;/a&gt;</pre></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 defect on product card links (24x24 minimum). Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>5a65af727074a7d3</code></td>
+    <td><strong>non-text-contrast</strong><br /><small>scripted</small></td>
+    <td>1.4.11<br /><small>Non-text Contrast</small></td>
+    <td class="sev-moderate">moderate<br /><small>Control boundaries below 3:1 (sort select and search input at 1.30:1, clear-search button fill at 1.63:1): the controls are operable, but their edge is hard to see.</small></td>
+    <td>home<br /><small>1 occurrence(s)</small></td>
+    <td><small>select[data-test=sort] &quot;Name (A - Z)Name (Z - A)Price &quot; border contrast 1.30:1</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>f4f50482997385b4</code></td>
+    <td><strong>non-text-contrast</strong><br /><small>scripted</small></td>
+    <td>1.4.11<br /><small>Non-text Contrast</small></td>
+    <td class="sev-moderate">moderate<br /><small>Control boundaries below 3:1 (sort select and search input at 1.30:1, clear-search button fill at 1.63:1): the controls are operable, but their edge is hard to see.</small></td>
+    <td>home<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#search-query[data-test=search-query] border contrast 1.30:1</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>9f1a108a8028a691</code></td>
+    <td><strong>non-text-contrast</strong><br /><small>scripted</small></td>
+    <td>1.4.11<br /><small>Non-text Contrast</small></td>
+    <td class="sev-moderate">moderate<br /><small>Control boundaries below 3:1 (sort select and search input at 1.30:1, clear-search button fill at 1.63:1): the controls are operable, but their edge is hard to see.</small></td>
+    <td>home<br /><small>1 occurrence(s)</small></td>
+    <td><small>button[data-test=search-reset] &quot;X&quot; fill contrast 1.63:1</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 styles: Bootstrap-default input borders at 1.30:1 and the clear-search button fill at 1.63:1. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>6fb2312eac83b641</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>first-name-error: &quot;First name is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>918cf00cc453a658</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>last-name-error: &quot;Last name is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>e751831b9b21c643</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>dob-error: &quot;Please enter a valid date in YYYY-MM-DD &quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>976f6234714ad5ee</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>street-error: &quot;Street is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>7fcbf4628152eb53</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>postal_code-error: &quot;Postcode is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>2f460c2cd46f6665</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>city-error: &quot;City is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>b24a7494ecb12c99</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>state-error: &quot;State is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>cdb89989b11fa5e1</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>country-error: &quot;Country is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>139b217ecd8fb8b5</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>phone-error: &quot;Phone is required.&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>50744eeccd0043c9</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>email-error: &quot;Email is required&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>4e87ec3f1e38664f</code></td>
+    <td><strong>error-announcement</strong><br /><small>scripted</small></td>
+    <td>3.3.1, 4.1.3<br /><small>Error Identification, Status Messages</small></td>
+    <td class="sev-serious">serious<br /><small>The registration errors are neither tied to their field nor in a live region: a screen-reader user may not know why registration failed, which blocks creating an account.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>password-error: &quot;Password is required  Password must be m&quot; (no aria-describedby, no live region)</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 registration form shows errors without aria-describedby or a live region. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>a014ce305799bac7</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#first_name[data-test=first-name] expects autocomplete &quot;given-name&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>926c3fa966a6b6e9</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#last_name[data-test=last-name] expects autocomplete &quot;family-name&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>36509086bf259df1</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#street[data-test=street] expects autocomplete &quot;street-address&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>9151213e0e21015d</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#postal_code[data-test=postal_code] expects autocomplete &quot;postal-code&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>b5baa8144aa2bd9f</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#city[data-test=city] expects autocomplete &quot;address-level2&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>6dbc09528843e189</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#state[data-test=state] expects autocomplete &quot;address-level1&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>b298825207453942</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>select#country[data-test=country] &quot;Your country *AlbaniaÅland Isl&quot; expects autocomplete &quot;country&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>66a1e8eb7c834fea</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#phone[data-test=phone] expects autocomplete &quot;tel&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>16797ef944db34d8</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>register-errors<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#email[data-test=email] expects autocomplete &quot;email&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>16d413cfdcf90502</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>contact<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#first_name[data-test=first-name] expects autocomplete &quot;given-name&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>363b9a6ef50d4ae0</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>contact<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#last_name[data-test=last-name] expects autocomplete &quot;family-name&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>690a8cb5541c7366</code></td>
+    <td><strong>input-purpose</strong><br /><small>scripted</small></td>
+    <td>1.3.5<br /><small>Identify Input Purpose</small></td>
+    <td class="sev-moderate">moderate<br /><small>Form fields carry no autocomplete token: slower to fill on mobile and with assistive technology; every field still works by hand.</small></td>
+    <td>contact<br /><small>1 occurrence(s)</small></td>
+    <td><small>input#email[data-test=email] expects autocomplete &quot;email&quot;</small></td>
+    <td><small>first 2026-12-30 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 forms carry no autocomplete tokens. Reported, not patched in the SUT.</small></small></td>
+  </tr>
+<tr>
+    <td><code>3d91ba77b52bffdd</code></td>
+    <td><strong>reflow</strong><br /><small>scripted</small></td>
+    <td>1.4.10<br /><small>Reflow</small></td>
+    <td class="sev-moderate">moderate<br /><small>At 320 CSS px the cart table needs sideways scrolling (measured: scrollWidth 430 against 320 on Linux fonts, 320 on Windows fonts): the purchase stays possible, the content has to be panned.</small></td>
+    <td>cart<br /><small>1 occurrence(s)</small></td>
+    <td><small>table</small></td>
+    <td><small>first 2027-01-02 · last 2027-01-02</small></td>
+    <td><small><strong>waived</strong> until 2027-06-30<br /><small>Dragos (portfolio owner) — upstream: testsmith-io/practice-software-testing, tag 2.0 — Upstream Toolshop 2.0 cart table needs 430 px at a 320 px viewport with the Linux fonts (four columns). Reported, not patched in the SUT. Scoped to linux: with the Windows fonts the page fits 320 px and the finding is not measured there.</small></small></td>
+  </tr>
+</tbody>
+</table>
+
+<h2>3. States of the shop scanned</h2>
+<table>
+<thead><tr><th>State</th><th>What it is</th><th>URL</th><th>Occurrences</th><th>Rules</th><th>Needs review (axe incomplete)</th><th>Screenshot</th></tr></thead>
+<tbody>
+<tr>
+    <td><code>home</code></td>
+    <td>Home</td>
+    <td><small>http://localhost:4200/</small></td>
+    <td>4</td>
+    <td>aria-hidden-focus, list</td>
+    <td><small>color-contrast, label-content-name-mismatch</small></td>
+    <td><a href="evidence/home.png">home.png</a></td>
+  </tr>
+<tr>
+    <td><code>menu-open</code></td>
+    <td>Home, user menu open</td>
+    <td><small>http://localhost:4200/</small></td>
+    <td>4</td>
+    <td>aria-hidden-focus, list</td>
+    <td><small>color-contrast, label-content-name-mismatch</small></td>
+    <td><a href="evidence/menu-open.png">menu-open.png</a></td>
+  </tr>
+<tr>
+    <td><code>search-results</code></td>
+    <td>Search with results</td>
+    <td><small>http://localhost:4200/</small></td>
+    <td>4</td>
+    <td>aria-hidden-focus, list</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/search-results.png">search-results.png</a></td>
+  </tr>
+<tr>
+    <td><code>search-empty</code></td>
+    <td>Search with no results</td>
+    <td><small>http://localhost:4200/</small></td>
+    <td>4</td>
+    <td>aria-hidden-focus, list</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/search-empty.png">search-empty.png</a></td>
+  </tr>
+<tr>
+    <td><code>product</code></td>
+    <td>Product detail</td>
+    <td><small>http://localhost:4200/product/01MBAW29Z9WASP5KG4DHAN81M3</small></td>
+    <td>5</td>
+    <td>aria-hidden-focus, target-size</td>
+    <td><small>aria-prohibited-attr, aria-valid-attr-value, color-contrast</small></td>
+    <td><a href="evidence/product.png">product.png</a></td>
+  </tr>
+<tr>
+    <td><code>cart</code></td>
+    <td>Checkout step 1: cart</td>
+    <td><small>http://localhost:4200/checkout</small></td>
+    <td>2</td>
+    <td>aria-hidden-focus, label-content-name-mismatch</td>
+    <td><small>bypass, color-contrast</small></td>
+    <td><a href="evidence/cart.png">cart.png</a></td>
+  </tr>
+<tr>
+    <td><code>checkout-address</code></td>
+    <td>Checkout step 3: address</td>
+    <td><small>http://localhost:4200/checkout</small></td>
+    <td>2</td>
+    <td>aria-hidden-focus, label-content-name-mismatch</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/checkout-address.png">checkout-address.png</a></td>
+  </tr>
+<tr>
+    <td><code>checkout-payment</code></td>
+    <td>Checkout step 4: payment</td>
+    <td><small>http://localhost:4200/checkout</small></td>
+    <td>2</td>
+    <td>aria-hidden-focus, label-content-name-mismatch</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/checkout-payment.png">checkout-payment.png</a></td>
+  </tr>
+<tr>
+    <td><code>payment-success</code></td>
+    <td>Checkout: payment success</td>
+    <td><small>http://localhost:4200/checkout</small></td>
+    <td>2</td>
+    <td>aria-hidden-focus, label-content-name-mismatch</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/payment-success.png">payment-success.png</a></td>
+  </tr>
+<tr>
+    <td><code>confirmation</code></td>
+    <td>Order confirmation</td>
+    <td><small>http://localhost:4200/checkout</small></td>
+    <td>1</td>
+    <td>aria-hidden-focus</td>
+    <td><small>bypass, color-contrast</small></td>
+    <td><a href="evidence/confirmation.png">confirmation.png</a></td>
+  </tr>
+<tr>
+    <td><code>sign-in</code></td>
+    <td>Sign-in page</td>
+    <td><small>http://localhost:4200/auth/login</small></td>
+    <td>2</td>
+    <td>aria-hidden-focus, button-name</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/sign-in.png">sign-in.png</a></td>
+  </tr>
+<tr>
+    <td><code>sign-in-error</code></td>
+    <td>Sign-in with wrong credentials</td>
+    <td><small>http://localhost:4200/auth/login</small></td>
+    <td>2</td>
+    <td>aria-hidden-focus, button-name</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/sign-in-error.png">sign-in-error.png</a></td>
+  </tr>
+<tr>
+    <td><code>register</code></td>
+    <td>Registration page</td>
+    <td><small>http://localhost:4200/auth/register</small></td>
+    <td>3</td>
+    <td>aria-hidden-focus, button-name, list</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/register.png">register.png</a></td>
+  </tr>
+<tr>
+    <td><code>register-errors</code></td>
+    <td>Registration, validation errors</td>
+    <td><small>http://localhost:4200/auth/register</small></td>
+    <td>3</td>
+    <td>aria-hidden-focus, button-name, list</td>
+    <td><small>aria-valid-attr-value, color-contrast</small></td>
+    <td><a href="evidence/register-errors.png">register-errors.png</a></td>
+  </tr>
+<tr>
+    <td><code>contact</code></td>
+    <td>Contact page</td>
+    <td><small>http://localhost:4200/contact</small></td>
+    <td>1</td>
+    <td>aria-hidden-focus</td>
+    <td><small>color-contrast</small></td>
+    <td><a href="evidence/contact.png">contact.png</a></td>
+  </tr>
+</tbody>
+</table>
+
+<h2>4. Trend across runs</h2>
+<table>
+<thead><tr><th>Date</th><th>Unique findings</th><th>Occurrences</th><th>Criteria failing</th><th>Gate</th></tr></thead>
+<tbody>
+<tr>
+    <td>2026-12-30</td>
+    <td>37</td>
+    <td>68</td>
+    <td>8</td>
+    <td>PASS</td>
+  </tr>
+<tr>
+    <td>2027-01-02</td>
+    <td>38</td>
+    <td>68</td>
+    <td>9</td>
+    <td>PASS</td>
+  </tr>
+</tbody>
+</table>
+
+<h2>5. Coverage and the lab</h2>
+<p><strong>axe-core:</strong> 23 of 55 criteria have at least one rule;
+<strong>manual:</strong> 22 criteria have no automated method on the shop.</p>
+<table>
+<thead><tr><th>Scripted check</th><th>Runs on the shop</th><th>Failed runs</th></tr></thead>
+<tbody>
+<tr><td><code>error-announcement</code></td><td>2</td><td>1</td></tr>
+<tr><td><code>focus-not-obscured</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>focus-order</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>focus-visible</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>heading-text</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>input-purpose</code></td><td>3</td><td>2</td></tr>
+<tr><td><code>keyboard-checkout</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>keyboard-reachable</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>no-keyboard-trap</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>non-text-contrast</code></td><td>1</td><td>1</td></tr>
+<tr><td><code>reading-order</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>reflow</code></td><td>4</td><td>1</td></tr>
+<tr><td><code>resize-text</code></td><td>2</td><td>0</td></tr>
+<tr><td><code>status-announced-action</code></td><td>1</td><td>0</td></tr>
+<tr><td><code>text-spacing</code></td><td>2</td><td>0</td></tr>
+</tbody>
+</table>
+<h3>Planted-violation lab (measured on this run)</h3>
+<table>
+<tbody>
+<tr><th>Criteria planted</th><td>33 of 55 (22 outside the lab, manual)</td></tr>
+<tr><th>Controls scanned</th><td>33</td></tr>
+<tr><th>False positives on the controls</th><td>0</td></tr>
+<tr><th>Planted violations caught by axe as violations</th><td>11 of 11</td></tr>
+<tr><th>Planted violations axe left for review</th><td>2 of 2</td></tr>
+<tr><th>Planted violations caught by the scripted checks</th><td>11 of 11</td></tr>
+<tr><th>Blind spots that stayed silent in axe</th><td>20 of 20 (9 manual in the lab)</td></tr>
+</tbody>
+</table>
+
+<h2>6. What this report is not</h2>
+<ul>
+<li>This is an automated readiness report plus the checks named scripted and manual in the catalogue; it is not a legal opinion and not a certification. There is no official EAA certificate.</li>
+<li>axe-core checks only what a machine can check: in this project 23 of the 55 WCAG 2.2 A/AA criteria have a rule at all, and a rule that fires on nothing is not proof that a page conforms.</li>
+<li>A waived finding is still a failure of its criterion. The waiver says the defect is known, owned and dated; it does not make the shop conformant.</li>
+<li>Resize text is measured with CSS zoom as a heuristic; no real text-only zoom or screen reader was part of this run.</li>
+<li>axe&#39;s incomplete results (for example color-contrast over gradients) are handed to a person and are not counted as pass or fail here.</li>
+</ul>
+</body>
+</html>
